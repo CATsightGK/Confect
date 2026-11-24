@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "": [
+            { "model": "glazeflan:block/pudding_normal" },
+            { "model": "glazeflan:block/pudding_normal", "y": 90 },
+            { "model": "glazeflan:block/pudding_normal", "y": 180 },
+            { "model": "glazeflan:block/pudding_normal", "y": 270 }
+        ]
+    }
+}

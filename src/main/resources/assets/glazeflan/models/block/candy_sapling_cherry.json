@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "cross":  "glazeflan:block/candy_sapling.3"
+                 },
+    "parent":  "minecraft:block/cross"
+}

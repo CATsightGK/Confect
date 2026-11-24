@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:pudding"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.eat_block.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.eat_block.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "glazeflan:craft_fork",
+  "criteria": {
+    "eat_block": {
+      "trigger": "glazeflan:eat_block"
+    }
+  }
+}

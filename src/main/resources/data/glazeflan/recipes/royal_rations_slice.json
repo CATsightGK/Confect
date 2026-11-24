@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "glazeflan:royal_rations"
+    }
+  ],
+  "result": {
+    "item": "glazeflan:royal_rations_slice"
+  }
+}

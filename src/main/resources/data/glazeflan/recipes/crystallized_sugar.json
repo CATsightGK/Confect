@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:rock_candy"
+    }
+  },
+  "result": {
+    "item": "glazeflan:crystallized_sugar"
+  }
+}

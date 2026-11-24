@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "glazeflan:block/matcha_wafer_cone_block"
+    },
+    "axis=x": {
+      "model": "glazeflan:block/matcha_wafer_cone_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "glazeflan:block/matcha_wafer_cone_block",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:chewing_gum"
+    }
+  },
+  "result": {
+    "item": "glazeflan:chewing_gum_block"
+  }
+}

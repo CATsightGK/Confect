@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "glazeflan:block/caramel_lamp"
+    },
+    "hanging=true": {
+      "model": "glazeflan:block/caramel_lamp_hanging"
+    }
+  }
+}

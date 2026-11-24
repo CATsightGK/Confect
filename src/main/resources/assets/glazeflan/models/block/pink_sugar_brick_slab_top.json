@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "glazeflan:block/pink_sugar_brick",
+    "side": "glazeflan:block/pink_sugar_brick",
+    "top": "glazeflan:block/pink_sugar_brick"
+  }
+}

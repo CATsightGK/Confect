@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:lollipop_seeds"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.lollipop_plant.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.lollipop_plant.description"
+    }
+  },
+  "parent": "glazeflan:plant_dragibus",
+  "criteria": {
+    "lollipop_plant": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "glazeflan:lollipop_plant"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

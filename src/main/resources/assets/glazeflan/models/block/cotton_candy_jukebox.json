@@ -1,0 +1,12 @@
+{
+    "textures":  {
+                     "north":  "glazeflan:block/jukebox_side",
+                     "south":  "glazeflan:block/jukebox_side",
+                     "up":  "glazeflan:block/jukebox_top_empty",
+                     "west":  "glazeflan:block/jukebox_side",
+                     "particle":  "glazeflan:block/jukebox_side",
+                     "east":  "glazeflan:block/jukebox_side",
+                     "down":  "glazeflan:block/jukebox_side"
+                 },
+    "parent":  "minecraft:block/cube"
+}

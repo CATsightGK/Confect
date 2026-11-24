@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "glazeflan:flour",
+    "glazeflan:ice_cream",
+    "glazeflan:pudding",
+    "glazeflan:candy_farmland",
+    "glazeflan:candy_grass_block",
+    "glazeflan:milk_brownie_block",
+    "glazeflan:milk_brownie_cake_roll_block",
+    "glazeflan:chocolate_covered_white_brownie",
+    "glazeflan:white_brownie_block",
+    "glazeflan:white_brownie_cake_roll_block",
+    "glazeflan:dark_candy_grass_block",
+    "glazeflan:dark_brownie_block",
+    "glazeflan:dark_brownie_cake_roll_block",
+    "glazeflan:red_gummy_block",
+    "glazeflan:red_hardened_gummy_block"
+  ]
+}

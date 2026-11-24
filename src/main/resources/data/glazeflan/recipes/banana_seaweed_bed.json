@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "PPP"
+  ],
+  "key": {
+    "#": { "item": "glazeflan:banana_block" },
+    "P": { "tag": "glazeflan:marshmallow_planks" }
+  },
+  "result": { "item": "glazeflan:banana_seaweed_bed_block" }
+}

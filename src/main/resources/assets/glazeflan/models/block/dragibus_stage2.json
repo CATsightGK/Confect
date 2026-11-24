@@ -1,0 +1,6 @@
+{
+    "parent": "block/crop",
+    "textures": {
+        "crop": "glazeflan:block/dragibus_crops.2"
+    }
+}

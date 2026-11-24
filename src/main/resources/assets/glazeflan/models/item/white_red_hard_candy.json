@@ -1,0 +1,7 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "glazeflan:item/hard_candy_white_red"
+	}
+}
+

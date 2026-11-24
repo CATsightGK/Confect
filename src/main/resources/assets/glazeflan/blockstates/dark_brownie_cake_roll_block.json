@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "glazeflan:block/chocolate/dark_brownie_cake_roll_block"
+    },
+    "axis=z": {
+      "model": "glazeflan:block/chocolate/dark_brownie_cake_roll_block",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "glazeflan:block/chocolate/dark_brownie_cake_roll_block",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,21 @@
+﻿{
+    "key":  {
+                "W":  {
+                          "item":  "glazeflan:wafer_stick"
+                      },
+                "B":  {
+                          "item":  "glazeflan:dark_chocolate_bar"
+                      }
+            },
+    "category":  "equipment",
+    "pattern":  [
+                    " B ",
+                    " B ",
+                    " W "
+                ],
+    "result":  {
+                   "item":  "glazeflan:dark_chocolate_sword"
+               },
+    "type":  "minecraft:crafting_shaped"
+}
+

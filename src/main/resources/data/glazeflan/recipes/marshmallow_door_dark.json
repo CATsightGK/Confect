@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:marshmallow_planks_dark"
+    }
+  },
+  "result": {
+    "item": "glazeflan:marshmallow_door_dark",
+    "count": 3
+  }
+}

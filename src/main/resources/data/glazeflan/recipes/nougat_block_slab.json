@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [ "###" ],
+  "key": {
+    "#": { "item": "glazeflan:nougat_block" }
+  },
+  "result": {
+    "item": "glazeflan:nougat_block_slab",
+    "count": 6
+  }
+}

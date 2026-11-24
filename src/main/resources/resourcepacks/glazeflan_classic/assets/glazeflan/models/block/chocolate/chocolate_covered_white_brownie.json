@@ -1,0 +1,10 @@
+﻿{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "glazeflan:block/candy_soil_white",
+    "side": "glazeflan:block/candy_grass_white_side",
+    "top": "glazeflan:block/chocolate_block_milk",
+    "particle": "glazeflan:block/candy_soil_white"
+  }
+}
+

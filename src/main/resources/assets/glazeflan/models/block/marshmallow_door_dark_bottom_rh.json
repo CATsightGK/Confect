@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/door_bottom_right",
+    "textures": {
+        "bottom": "glazeflan:block/marshmallow_door_dark_bottom",
+        "top": "glazeflan:block/marshmallow_door_dark_top"
+    }
+}

@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "#":  {
+                          "item":  "glazeflan:wafer_stick_block"
+                      },
+                "@":  {
+                          "item":  "glazeflan:dark_chocolate_bar"
+                      }
+            },
+    "category":  "misc",
+    "pattern":  [
+                    "@@",
+                    "##"
+                ],
+    "result":  {
+                   "item":  "glazeflan:dark_chocolate_workbench"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

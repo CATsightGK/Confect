@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:licorice_furnace"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.licorice_furnace.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.licorice_furnace.desc"
+    }
+  },
+  "parent": "glazeflan:licorice",
+  "criteria": {
+    "licorice_furnace": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:licorice_furnace"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "glazeflan:licorice_furnace"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "licorice_furnace",
+      "recipe"
+    ]
+  ]
+}

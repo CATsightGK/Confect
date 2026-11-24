@@ -1,0 +1,8 @@
+{
+  "type": "glazeflan:licorice_smelting",
+  "category": "blocks",
+  "ingredient": { "item": "glazeflan:trampojelly" },
+  "result": { "item": "glazeflan:red_trampojelly" },
+  "experience": 0.7,
+  "cookingtime": 200
+}

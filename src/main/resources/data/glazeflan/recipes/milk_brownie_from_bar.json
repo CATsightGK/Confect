@@ -1,0 +1,25 @@
+﻿{
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:sugar"
+                        },
+                        {
+                            "tag":  "forge:eggs"
+                        },
+                        {
+                            "item":  "glazeflan:milk_chocolate_bar"
+                        },
+                        {
+                            "tag":  "forge:crops/wheat"
+                        },
+                        {
+                            "item":  "glazeflan:butter"
+                        }
+                    ],
+    "category":  "misc",
+    "result":  {
+                   "count":  6,
+                   "item":  "glazeflan:milk_brownie"
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

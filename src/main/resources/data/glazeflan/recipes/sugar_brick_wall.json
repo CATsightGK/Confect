@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": { "item": "glazeflan:sugar_brick" }
+  },
+  "result": {
+    "item": "glazeflan:sugar_brick_wall",
+    "count": 6
+  }
+}

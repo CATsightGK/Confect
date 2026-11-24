@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  $",
+    " $ ",
+    "#  "
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:candy_cane"
+    },
+    "$": {
+      "item": "glazeflan:honey_shard"
+    }
+  },
+  "result": {
+    "item": "glazeflan:honey_bolt",
+    "count": 4
+  }
+}

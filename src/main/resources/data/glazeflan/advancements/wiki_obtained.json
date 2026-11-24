@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:wiki"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.wiki_obtained.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.wiki_obtained.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "glazeflan:root",
+  "criteria": {
+    "wiki": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:wiki"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

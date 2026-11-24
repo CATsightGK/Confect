@@ -1,0 +1,27 @@
+{
+  "type": "glazeflan:candy_world",
+  "generator": {
+    "type": "glazeflan:candy_world",
+    "biome_source": {
+      "type": "glazeflan:candy_world",
+      "biomes": [
+        "glazeflan:sugar_oceans",
+        "glazeflan:sugar_river",
+        "glazeflan:white_chocolate_river",
+        "glazeflan:sugar_plains",
+        "glazeflan:hard_candy_plains",
+        "glazeflan:sugar_forest",
+        "glazeflan:sugar_enchanted_forest",
+        "glazeflan:chocolate_forest",
+        "glazeflan:cotton_candy_plains",
+        "glazeflan:gummy_swamp",
+        "glazeflan:caramel_forest",
+        "glazeflan:sugar_cold_forest",
+        "glazeflan:ice_cream_plains",
+        "glazeflan:ice_cream_sky_mountains",
+        "glazeflan:sugar_mountains",
+        "glazeflan:sugar_hell_mountains"
+      ]
+    }
+  }
+}

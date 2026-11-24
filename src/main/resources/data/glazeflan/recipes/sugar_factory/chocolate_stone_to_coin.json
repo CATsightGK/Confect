@@ -1,0 +1,13 @@
+{
+  "type": "glazeflan:sugar_factory",
+  "ingredient": {
+    "item": "glazeflan:chocolate_stone"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "glazeflan:chocolate_coin",
+    "count": 1
+  },
+  "processing_time": 240,
+  "factory": "both"
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "glazeflan:red_gummy_block",
+    "glazeflan:orange_gummy_block",
+    "glazeflan:yellow_gummy_block",
+    "glazeflan:white_gummy_block",
+    "glazeflan:green_gummy_block"
+  ]
+}

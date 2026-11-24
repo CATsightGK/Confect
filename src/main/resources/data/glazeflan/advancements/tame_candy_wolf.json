@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bone"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.tame_candy_wolf.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.tame_candy_wolf.desc"
+    }
+  },
+  "parent": "glazeflan:candy_cane",
+  "criteria": {
+    "tamed_animal": {
+      "trigger": "glazeflan:tame_candy_wolf"
+    }
+  }
+}

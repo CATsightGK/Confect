@@ -1,0 +1,13 @@
+﻿{
+    "ingredients":  [
+                        {
+                            "item":  "glazeflan:orange_gummy_worm"
+                        }
+                    ],
+    "category":  "misc",
+    "result":  {
+                   "count":  3,
+                   "item":  "glazeflan:orange_gummy"
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

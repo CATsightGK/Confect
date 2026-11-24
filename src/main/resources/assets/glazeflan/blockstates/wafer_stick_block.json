@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "glazeflan:block/wafer_stick_block"
+    },
+    "axis=x": {
+      "model": "glazeflan:block/wafer_stick_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "glazeflan:block/wafer_stick_block",
+      "x": 90
+    }
+  }
+}

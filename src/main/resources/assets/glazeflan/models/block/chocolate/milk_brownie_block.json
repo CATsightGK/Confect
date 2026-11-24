@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "glazeflan:block/milk_brownie_block_end",
+    "side": "glazeflan:block/milk_brownie_block_side"
+  }
+}

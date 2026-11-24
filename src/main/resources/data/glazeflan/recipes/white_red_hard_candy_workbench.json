@@ -1,0 +1,19 @@
+{
+    "key":  {
+                "#":  {
+                          "item":  "glazeflan:white_red_hard_candy_block"
+                      },
+                "@":  {
+                          "item":  "glazeflan:raspberry_cotton_candy"
+                      }
+            },
+    "category":  "misc",
+    "pattern":  [
+                    "@@",
+                    "##"
+                ],
+    "result":  {
+                   "item":  "glazeflan:white_red_hard_candy_workbench"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "glazeflan:licorice_smelting",
+  "category": "blocks",
+  "ingredient": { "item": "glazeflan:square_pattern_nougat_block" },
+  "result": { "item": "glazeflan:chiseled_nougat_block" },
+  "experience": 0.7,
+  "cookingtime": 200
+}

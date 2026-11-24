@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:marshmallow_stick"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.marshmallow_stick.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.marshmallow_stick.desc"
+    }
+  },
+  "parent": "glazeflan:candy_world",
+  "criteria": {
+    "marshmallow_stick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:marshmallow_stick"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "glazeflan:marshmallow_stick"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "marshmallow_stick",
+      "recipe"
+    ]
+  ]
+}

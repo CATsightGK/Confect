@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "glazeflan:item/glue_dynamite"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "stage": 1.0
+      },
+      "model": "glazeflan:item/glue_dynamite_1"
+    },
+    {
+      "predicate": {
+        "stage": 2.0
+      },
+      "model": "glazeflan:item/dynamite_2"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+    "parent": "block/farmland",
+    "textures": {
+        "particle": "glazeflan:block/flour",
+        "dirt": "glazeflan:block/flour",
+        "top": "glazeflan:block/soil_top1"
+    }
+}

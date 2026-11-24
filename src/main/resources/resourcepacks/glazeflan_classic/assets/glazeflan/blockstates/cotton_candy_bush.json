@@ -1,0 +1,21 @@
+﻿{
+  "variants": {
+    "": [
+      {
+        "model": "glazeflan:block/sugar/cotton_candy_bush0"
+      },
+      {
+        "model": "glazeflan:block/sugar/cotton_candy_bush1"
+      },
+      {
+        "model": "glazeflan:block/sugar/cotton_candy_bush2"
+      },
+      {
+        "model": "glazeflan:block/sugar/cotton_candy_bush3"
+      },
+      {
+        "model": "glazeflan:block/sugar/cotton_candy_bush4"
+      }
+    ]
+  }
+}

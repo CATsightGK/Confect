@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "L",
+    "S",
+    "S"
+  ],
+  "key": {
+    "L": {
+      "item": "glazeflan:licorice"
+    },
+    "S": {
+      "item": "glazeflan:marshmallow_stick"
+    }
+  },
+  "result": {
+    "item": "glazeflan:licorice_shovel"
+  }
+}

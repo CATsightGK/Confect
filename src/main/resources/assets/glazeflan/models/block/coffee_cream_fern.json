@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "glazeflan:block/coffee_cream_fern"
+  }
+}

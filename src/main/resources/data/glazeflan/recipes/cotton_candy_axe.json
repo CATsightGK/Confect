@@ -1,0 +1,20 @@
+﻿{
+    "key":  {
+                "W":  {
+                          "item":  "glazeflan:wafer_stick"
+                      },
+                "B":  {
+                          "item":  "glazeflan:cotton_candy"
+                      }
+            },
+    "category":  "equipment",
+    "pattern":  [
+                    "BB ",
+                    "BW ",
+                    " W "
+                ],
+    "result":  {
+                   "item":  "glazeflan:cotton_candy_axe"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

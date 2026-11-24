@@ -1,0 +1,8 @@
+﻿{
+  "parent": "block/cross",
+  "textures":
+  {
+    "cross": "glazeflan:block/milk_chocolate_mushroom0"
+  }
+}
+

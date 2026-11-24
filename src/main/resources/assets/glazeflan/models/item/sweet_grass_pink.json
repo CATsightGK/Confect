@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "glazeflan:block/sweet_grass.0"
+                 },
+    "parent":  "minecraft:item/generated"
+}

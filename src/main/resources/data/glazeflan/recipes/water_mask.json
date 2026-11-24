@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#$#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:pure_rock_candy"
+    },
+    "$": {
+      "item": "glazeflan:cranberry_scale"
+    }
+  },
+  "result": {
+    "item": "glazeflan:water_mask"
+  }
+}

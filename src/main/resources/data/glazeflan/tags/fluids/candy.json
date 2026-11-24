@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "glazeflan:liquid_chocolate",
+    "glazeflan:flowing_liquid_chocolate",
+    "glazeflan:liquid_candy",
+    "glazeflan:flowing_liquid_candy"
+  ]
+}

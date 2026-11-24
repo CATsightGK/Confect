@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stick"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.stick.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.stick.desc"
+    }
+  },
+  "parent": "glazeflan:candy_world",
+  "criteria": {
+    "stick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:stick"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "glazeflan:stick"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "stick",
+      "recipe"
+    ]
+  ]
+}

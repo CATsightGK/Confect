@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=1": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=2": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=3": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=4": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=5": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=6": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=7": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=8": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=9": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=10": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=11": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=12": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=13": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=14": {
+      "model": "glazeflan:block/caramel"
+    },
+    "level=15": {
+      "model": "glazeflan:block/caramel"
+    }
+  }
+}

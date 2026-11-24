@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "glazeflan:block/marshmallow_lantern"
+    },
+    "hanging=true": {
+      "model": "glazeflan:block/marshmallow_lantern_hanging"
+    }
+  }
+}

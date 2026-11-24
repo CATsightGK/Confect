@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:marshmallow_fence"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.candy_cane_fence.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.candy_cane_fence.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "glazeflan:candy_cane",
+  "criteria": {
+    "candy_cane_fence": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:candy_cane_fence"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "glazeflan:candy_cane_fence"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "candy_cane_fence",
+      "recipe"
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "tag": "glazeflan:marshmallow_planks"
+    }
+  },
+  "result": {
+    "item": "glazeflan:marshmallow_stick",
+    "count": 4
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     " ":  {
+                               "model":  "glazeflan:block/marshmallow_planks_light"
+                           }
+                 }
+}

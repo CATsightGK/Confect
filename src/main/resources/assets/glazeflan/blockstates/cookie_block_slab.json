@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=bottom": { "model": "glazeflan:block/cookie_block_slab" },
+    "type=double": { "model": "glazeflan:block/cookie_block_slab_double" },
+    "type=top": { "model": "glazeflan:block/cookie_block_slab_top" }
+  }
+}

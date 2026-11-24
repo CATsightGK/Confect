@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "glazeflan:block/caramel_glass_0"
+  }
+}

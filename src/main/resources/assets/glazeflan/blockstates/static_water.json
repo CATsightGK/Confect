@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "glazeflan:block/static_water"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+﻿{
+    "key":  {
+                "#":  {
+                          "item":  "glazeflan:candy_cane"
+                      }
+            },
+    "category":  "misc",
+    "pattern":  [
+                    "##",
+                    "##"
+                ],
+    "result":  {
+                   "item":  "glazeflan:candy_cane_block"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Specification-Title: glazeflan
+Specification-Vendor: Valentin4311, Cryptic Mushroom, GPT-5 Codex
+Specification-Version: 1
+Implementation-Title: ProjectC:GlazeFlan
+Implementation-Vendor: Valentin4311, Cryptic Mushroom, GPT-5 Codex
+MixinConfigs: glazeflan.mixins.json
+

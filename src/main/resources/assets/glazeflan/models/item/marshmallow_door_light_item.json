@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "glazeflan:item/marshmallow_door_light_item"
+  }
+}

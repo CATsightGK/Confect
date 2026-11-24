@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "glazeflan:honeycomb_block"
+  },
+  "result": "glazeflan:honey_lamp",
+  "experience": 0.7,
+  "cookingtime": 200
+}

@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=1": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=2": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=3": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=4": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=5": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=6": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=7": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=8": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=9": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=10": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=11": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=12": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=13": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=14": {
+      "model": "glazeflan:block/grenadine"
+    },
+    "level=15": {
+      "model": "glazeflan:block/grenadine"
+    }
+  }
+}

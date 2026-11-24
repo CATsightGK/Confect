@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "glazeflan:block/marshmallow_slice"
+                 },
+    "parent":  "minecraft:item/generated"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "glazeflan:block/dark_chiffon_cake",
+    "side": "glazeflan:block/dark_chiffon_cake_side"
+  }
+}

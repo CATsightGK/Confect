@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "glazeflan:grenadine_glass_grid"
+    }
+  ],
+  "result": {
+    "item": "glazeflan:grenadine_glass"
+  }
+}

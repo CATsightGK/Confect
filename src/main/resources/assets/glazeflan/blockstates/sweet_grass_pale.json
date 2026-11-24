@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                               "model":  "glazeflan:block/sweet_grass_pale"
+                           }
+                 }
+}

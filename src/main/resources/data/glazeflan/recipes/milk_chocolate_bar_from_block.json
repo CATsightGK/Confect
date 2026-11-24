@@ -1,0 +1,13 @@
+﻿{
+    "ingredients":  [
+                        {
+                            "item":  "glazeflan:milk_chocolate_block"
+                        }
+                    ],
+    "category":  "misc",
+    "result":  {
+                   "count":  4,
+                   "item":  "glazeflan:milk_chocolate_bar"
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

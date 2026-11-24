@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "glazeflan:dynamite"
+    },
+    {
+      "item": "glazeflan:chewing_gum"
+    }
+  ],
+  "result": {
+    "item": "glazeflan:glue_dynamite"
+  }
+}

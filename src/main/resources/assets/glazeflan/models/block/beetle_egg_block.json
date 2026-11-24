@@ -1,0 +1,7 @@
+{
+  "parent": "glazeflan:block/candy_egg",
+  "textures": {
+    "particle": "glazeflan:block/beetle_egg",
+    "all": "glazeflan:block/beetle_egg"
+  }
+}

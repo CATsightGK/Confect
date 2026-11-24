@@ -1,0 +1,13 @@
+﻿{
+    "parent": "block/cube_mirrored",
+    "textures": {
+    	"particle": "glazeflan:block/candy_soil_milk",
+        "up": "glazeflan:block/candy_grass_milk_top",
+        "down": "glazeflan:block/candy_soil_milk",
+        "north": "glazeflan:block/candy_grass_milk_side",
+        "east": "glazeflan:block/candy_grass_milk_side",
+        "south": "glazeflan:block/candy_grass_milk_side",
+        "west": "glazeflan:block/candy_grass_milk_side"
+    }
+}
+

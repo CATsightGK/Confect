@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "forge:obj",
+  "model": "glazeflan:models/block/whipped_cream_sprinkles.obj",
+  "automatic_culling": false,
+  "shade_quads": true,
+  "flip_v": false,
+  "ambientocclusion": false,
+  "textures": {
+    "cream": "glazeflan:block/whipped_cream_strawberry_sprinkles",
+    "particle": "glazeflan:block/whipped_cream_strawberry_particle"
+  }
+}

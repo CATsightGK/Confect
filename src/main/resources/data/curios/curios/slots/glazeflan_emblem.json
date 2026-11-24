@@ -1,0 +1,8 @@
+{
+  "order": 200,
+  "icon": "glazeflan:slot/glazeflan_emblem_curios",
+  "size": 1,
+  "validators": [
+    "curios:tag"
+  ]
+}

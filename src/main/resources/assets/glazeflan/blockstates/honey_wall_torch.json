@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "glazeflan:block/honey_torch_wall"
+    },
+    "facing=south": {
+      "model": "glazeflan:block/honey_torch_wall",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "glazeflan:block/honey_torch_wall",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "glazeflan:block/honey_torch_wall",
+      "y": 270
+    }
+  }
+}

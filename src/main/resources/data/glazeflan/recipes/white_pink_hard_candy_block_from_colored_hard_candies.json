@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#@",
+    "@#"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:white_hard_candy"
+    },
+    "@": {
+      "item": "glazeflan:pink_hard_candy"
+    }
+  },
+  "result": {
+    "item": "glazeflan:white_pink_hard_candy_block"
+  }
+}

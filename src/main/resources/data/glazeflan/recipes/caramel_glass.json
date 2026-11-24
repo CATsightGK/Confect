@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": { "item": "minecraft:glass" },
+    "C": { "item": "glazeflan:caramel_block" }
+  },
+  "result": {
+    "item": "glazeflan:caramel_glass",
+    "count": 8
+  }
+}

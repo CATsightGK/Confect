@@ -1,0 +1,118 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "creature_spawn_probability": 0.1,
+  "effects": {
+    "sky_color": 14207743,
+    "fog_color": 11587794,
+    "water_color": 13473279,
+    "water_fog_color": 13473279,
+    "grass_color": 10712794,
+    "foliage_color": 11579647
+  },
+  "spawners": {
+    "creature": [
+      {
+        "type": "glazeflan:candy_pig",
+        "weight": 50,
+        "minCount": 4,
+        "maxCount": 6
+      },
+      {
+        "type": "glazeflan:gummy_bunny",
+        "weight": 60,
+        "minCount": 4,
+        "maxCount": 6
+      },
+      {
+        "type": "glazeflan:cotton_candy_sheep",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "monster": [
+      {
+        "type": "glazeflan:caramel_bee",
+        "weight": 60,
+        "minCount": 4,
+        "maxCount": 6
+      },
+      {
+        "type": "glazeflan:cotton_candy_spider",
+        "weight": 100,
+        "minCount": 4,
+        "maxCount": 4
+      },
+      {
+        "type": "glazeflan:candy_creeper",
+        "weight": 100,
+        "minCount": 8,
+        "maxCount": 15
+      },
+      {
+        "type": "glazeflan:suguard",
+        "weight": 100,
+        "minCount": 4,
+        "maxCount": 4
+      }
+    ],
+    "water_ambient": [
+      {
+        "type": "glazeflan:candy_fish",
+        "weight": 50,
+        "minCount": 4,
+        "maxCount": 4
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "glazeflan:honey_dungeon",
+      "glazeflan:underground_village"
+    ],
+    [
+      "glazeflan:floating_island"
+    ],
+    [],
+    [
+      "glazeflan:ore_honey",
+      "glazeflan:ore_licorice",
+      "glazeflan:ore_jelly",
+      "glazeflan:ore_nougat",
+      "glazeflan:ore_pez",
+      "glazeflan:ore_lapis",
+      "glazeflan:ore_chocolate_copper_slot",
+      "glazeflan:ore_sweetscape_milk_brownie",
+      "glazeflan:ore_sweetscape_white_brownie",
+      "glazeflan:ore_sweetscape_dark_brownie",
+      "glazeflan:ore_sweetscape_milk_brownie_cake_roll_x",
+      "glazeflan:ore_sweetscape_milk_brownie_cake_roll_y",
+      "glazeflan:ore_sweetscape_milk_brownie_cake_roll_z",
+      "glazeflan:ore_sweetscape_white_brownie_cake_roll_x",
+      "glazeflan:ore_sweetscape_white_brownie_cake_roll_y",
+      "glazeflan:ore_sweetscape_white_brownie_cake_roll_z",
+      "glazeflan:ore_sweetscape_dark_brownie_cake_roll_x",
+      "glazeflan:ore_sweetscape_dark_brownie_cake_roll_y",
+      "glazeflan:ore_sweetscape_dark_brownie_cake_roll_z",
+      "glazeflan:ore_sweetscape_sugar_cookie",
+      "glazeflan:ore_sweetscape_teleporter",
+      "glazeflan:ore_sweetscape_sugar_sand"
+    ],
+    [],
+    [],
+    [
+      "glazeflan:trees_enchanted_forest",
+      "glazeflan:candy_grass",
+      "glazeflan:sugar_essence_flowers",
+      "glazeflan:candy_seaweed"
+    ],
+    []
+  ]
+}

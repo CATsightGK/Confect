@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "glazeflan:dark_chocolate_brick"
+  },
+  "result": "glazeflan:dark_chocolate_brick_slab",
+  "count": 2
+}

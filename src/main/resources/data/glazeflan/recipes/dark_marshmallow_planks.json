@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "glazeflan:marshmallow_log_dark"
+    }
+  ],
+  "result": {
+    "item": "glazeflan:marshmallow_planks_dark",
+    "count": 4
+  }
+}

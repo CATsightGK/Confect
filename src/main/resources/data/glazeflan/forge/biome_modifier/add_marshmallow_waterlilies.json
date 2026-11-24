@@ -1,0 +1,22 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "glazeflan:caramel_forest",
+    "glazeflan:chocolate_forest",
+    "glazeflan:cotton_candy_plains",
+    "glazeflan:gummy_swamp",
+    "glazeflan:ice_cream_plains",
+    "glazeflan:ice_cream_sky_mountains",
+    "glazeflan:sugar_cold_forest",
+    "glazeflan:sugar_enchanted_forest",
+    "glazeflan:sugar_forest",
+    "glazeflan:sugar_hell_mountains",
+    "glazeflan:sugar_mountains",
+    "glazeflan:sugar_plains",
+    "glazeflan:hard_candy_plains",
+    "glazeflan:sugar_river",
+    "glazeflan:white_chocolate_river"
+  ],
+  "features": "glazeflan:marshmallow_waterlilies",
+  "step": "vegetal_decoration"
+}

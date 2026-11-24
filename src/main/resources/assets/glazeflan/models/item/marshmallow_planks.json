@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "glazeflan:block/marshmallow_planks.0"
+  }
+}

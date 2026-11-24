@@ -1,0 +1,12 @@
+﻿{
+  "variants": {
+    "": [
+      {
+        "model": "glazeflan:block/chocolate/dark_chocolate_mushroom0"
+      },
+      {
+        "model": "glazeflan:block/chocolate/dark_chocolate_mushroom1"
+      }
+    ]
+  }
+}

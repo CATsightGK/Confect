@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "glazeflan:block/chocolate_ice_cream",
+                     "top":  "glazeflan:block/chocolate_ice_cream",
+                     "side":  "glazeflan:block/chocolate_ice_cream"
+                 },
+    "parent":  "minecraft:block/stairs"
+}

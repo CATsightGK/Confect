@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "glazeflan:block/porous_biscuit_slice"
+    },
+    "waterlogged=true": {
+      "model": "glazeflan:block/porous_biscuit_slice"
+    }
+  }
+}

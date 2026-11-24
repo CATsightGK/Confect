@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:licorice_sword"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.licorice_sword.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.licorice_sword.desc"
+    }
+  },
+  "parent": "glazeflan:licorice",
+  "criteria": {
+    "licorice_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:licorice_sword"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "glazeflan:licorice_sword"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "licorice_sword",
+      "recipe"
+    ]
+  ]
+}

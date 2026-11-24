@@ -1,0 +1,5 @@
+{
+    "variants": {
+        "": { "model": "glazeflan:block/caramel_block" }
+    }
+}

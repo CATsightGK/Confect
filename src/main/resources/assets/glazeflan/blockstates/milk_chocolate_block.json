@@ -1,0 +1,20 @@
+﻿{
+  "variants": {
+    "": [
+      {
+        "model": "glazeflan:block/chocolate/milk_chocolate_block"
+      },
+      {
+        "model": "glazeflan:block/chocolate/milk_chocolate_block_mirrored"
+      },
+      {
+        "model": "glazeflan:block/chocolate/milk_chocolate_block",
+        "y": 180
+      },
+      {
+        "model": "glazeflan:block/chocolate/milk_chocolate_block_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

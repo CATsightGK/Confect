@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    "$ $"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:pure_rock_candy"
+    },
+    "$": {
+      "item": "glazeflan:jelly_shock_absorber"
+    }
+  },
+  "result": {
+    "item": "glazeflan:jelly_boots"
+  }
+}

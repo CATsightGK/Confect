@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "texture":  "glazeflan:block/white_chocolate_trapdoor"
+                 },
+    "parent":  "minecraft:block/template_orientable_trapdoor_bottom"
+}

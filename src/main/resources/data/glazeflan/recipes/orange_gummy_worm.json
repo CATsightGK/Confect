@@ -1,0 +1,17 @@
+﻿{
+    "key":  {
+                "#":  {
+                          "item":  "glazeflan:orange_gummy"
+                      }
+            },
+    "category":  "misc",
+    "pattern":  [
+                    "  #",
+                    " # ",
+                    "#  "
+                ],
+    "result":  {
+                   "item":  "glazeflan:orange_gummy_worm"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

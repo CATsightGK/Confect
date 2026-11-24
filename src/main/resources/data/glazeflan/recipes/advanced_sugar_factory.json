@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#%#",
+    "%$%",
+    "#%#"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:red_trampojelly"
+    },
+    "%": {
+      "item": "glazeflan:candied_cherry"
+    },
+    "$": {
+      "item": "glazeflan:sugar_factory"
+    }
+  },
+  "result": {
+    "item": "glazeflan:advanced_sugar_factory"
+  }
+}

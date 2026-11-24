@@ -1,0 +1,7 @@
+{
+    "multipart": [
+        { "when": { "axis": "y" }, "apply": { "model": "glazeflan:block/marshmallow_log.1" } },
+        { "when": { "axis": "z" }, "apply": { "model": "glazeflan:block/marshmallow_log_side.1" } },
+        { "when": { "axis": "x" }, "apply": { "model": "glazeflan:block/marshmallow_log_side.1", "y": 90 } }
+    ]
+}

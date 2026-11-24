@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "glazeflan:block/ice_cream.3"
+                 },
+    "parent":  "minecraft:block/cube_all"
+}

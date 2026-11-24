@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "glazeflan:block/banana_ice_cream",
+    "top": "glazeflan:block/banana_ice_cream",
+    "side": "glazeflan:block/banana_ice_cream"
+  }
+}

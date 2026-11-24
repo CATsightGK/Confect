@@ -1,0 +1,241 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "jelly": "glazeflan:block/strawberry_jelly_mold",
+    "particle": "glazeflan:block/strawberry_jelly_mold"
+  },
+  "elements": [
+    {
+      "name": "Body 1",
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        8,
+        7,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.0,
+            2.25,
+            3.5,
+            4.0
+          ],
+          "texture": "#jelly"
+        },
+        "east": {
+          "uv": [
+            0.5,
+            10.25,
+            3.5,
+            12.0
+          ],
+          "texture": "#jelly"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            2.25,
+            10.0,
+            4.0
+          ],
+          "texture": "#jelly"
+        },
+        "west": {
+          "uv": [
+            12.5,
+            2.25,
+            15.5,
+            4.0
+          ],
+          "texture": "#jelly"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            4.5,
+            6.0,
+            7.5
+          ],
+          "texture": "#jelly"
+        },
+        "down": {
+          "uv": [
+            8.5,
+            4.5,
+            10.0,
+            7.5
+          ],
+          "texture": "#jelly"
+        }
+      }
+    },
+    {
+      "name": "Rim front 1",
+      "from": [
+        3,
+        7,
+        3
+      ],
+      "to": [
+        8,
+        8,
+        6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            8.0,
+            4.75,
+            8.25
+          ],
+          "texture": "#jelly"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            10.0,
+            3.25,
+            10.25
+          ],
+          "texture": "#jelly"
+        },
+        "south": {
+          "uv": [
+            8.75,
+            8.5,
+            10.0,
+            8.75
+          ],
+          "texture": "#jelly"
+        },
+        "west": {
+          "uv": [
+            4.75,
+            8.75,
+            5.5,
+            9.0
+          ],
+          "texture": "#jelly"
+        },
+        "up": {
+          "uv": [
+            0.75,
+            4.75,
+            2.0,
+            5.5
+          ],
+          "texture": "#jelly"
+        }
+      }
+    },
+    {
+      "name": "Rim back 1",
+      "from": [
+        3,
+        7,
+        10
+      ],
+      "to": [
+        8,
+        8,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10.0,
+            8.0,
+            8.75,
+            8.25
+          ],
+          "texture": "#jelly"
+        },
+        "east": {
+          "uv": [
+            0.75,
+            10.0,
+            1.5,
+            10.25
+          ],
+          "texture": "#jelly"
+        },
+        "south": {
+          "uv": [
+            4.75,
+            8.5,
+            6.0,
+            8.75
+          ],
+          "texture": "#jelly"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            8.75,
+            7.25,
+            9.0
+          ],
+          "texture": "#jelly"
+        },
+        "up": {
+          "uv": [
+            0.75,
+            6.5,
+            2.0,
+            7.25
+          ],
+          "texture": "#jelly"
+        }
+      }
+    },
+    {
+      "name": "Rim left 1",
+      "from": [
+        3,
+        7,
+        6
+      ],
+      "to": [
+        6,
+        8,
+        10
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            10.5,
+            8.25,
+            9.5,
+            8.5
+          ],
+          "texture": "#jelly"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            8.75,
+            6.5,
+            9.0
+          ],
+          "texture": "#jelly"
+        },
+        "up": {
+          "uv": [
+            0.75,
+            5.5,
+            1.5,
+            6.5
+          ],
+          "texture": "#jelly"
+        }
+      }
+    }
+  ]
+}

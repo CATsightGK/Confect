@@ -1,0 +1,13 @@
+{
+  "type": "glazeflan:sugar_factory",
+  "ingredient": {
+    "item": "glazeflan:nougat_block"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "glazeflan:nougat_head",
+    "count": 1
+  },
+  "processing_time": 240,
+  "factory": "advanced"
+}

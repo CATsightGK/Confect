@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="glazeflan"
+version="@modVersion@"
+displayName="ProjectC:GlazeFlan"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/candycraft-extendededition"
+authors="Valentin4311, Cryptic Mushroom, GPT-5 Codex"
+description='''A standalone candy-dimension mod for Forge 1.20.1 that brings together content and design from multiple mods. CandyCraft is one of its roots.'''
+logoFile="logo.png"
+
+[[dependencies.glazeflan]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.glazeflan]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.glazeflan]]
+modId="jade"
+mandatory=false
+versionRange="[11.0.0,)"
+ordering="AFTER"
+side="BOTH"

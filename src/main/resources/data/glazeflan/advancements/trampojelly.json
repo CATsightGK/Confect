@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:trampojelly"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.trampojelly.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.trampojelly.desc"
+    }
+  },
+  "parent": "glazeflan:craft_licorice_furnace",
+  "criteria": {
+    "trampojelly": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:trampojelly"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

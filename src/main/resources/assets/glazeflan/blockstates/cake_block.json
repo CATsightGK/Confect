@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": [
+      { "model": "glazeflan:block/cake_block" },
+      { "model": "glazeflan:block/cake_block", "y": 90 },
+      { "model": "glazeflan:block/cake_block", "y": 180 },
+      { "model": "glazeflan:block/cake_block", "y": 270 }
+    ]
+  }
+}

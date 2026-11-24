@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": { "item": "glazeflan:jelly_ore" },
+  "result": "glazeflan:trampojelly",
+  "experience": 1.0,
+  "cookingtime": 200
+}

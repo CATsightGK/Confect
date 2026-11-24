@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "glazeflan:honeycomb_block"
+    }
+  ],
+  "result": {
+    "item": "glazeflan:honey_shard",
+    "count": 9
+  }
+}

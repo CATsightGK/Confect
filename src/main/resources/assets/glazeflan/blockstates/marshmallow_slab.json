@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=top": {
+      "model": "glazeflan:block/marshmallow_slab_top"
+    },
+    "type=bottom": {
+      "model": "glazeflan:block/marshmallow_slab"
+    },
+    "type=double": {
+      "model": "glazeflan:block/marshmallow_slab_double"
+    }
+  }
+}

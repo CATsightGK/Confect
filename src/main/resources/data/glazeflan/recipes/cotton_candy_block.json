@@ -1,0 +1,15 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:cotton_candy"
+    }
+  },
+  "result": {
+    "item": "glazeflan:cotton_candy_block"
+  }
+}

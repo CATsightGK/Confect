@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "L L",
+    "L L"
+  ],
+  "key": {
+    "L": {
+      "item": "glazeflan:pez"
+    }
+  },
+  "result": {
+    "item": "glazeflan:pez_leggings"
+  }
+}

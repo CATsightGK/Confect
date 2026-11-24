@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "HHH",
+    "HTH",
+    "HHH"
+  ],
+  "key": {
+    "H": {
+      "item": "glazeflan:honey_shard"
+    },
+    "T": {
+      "item": "glazeflan:honey_torch"
+    }
+  },
+  "result": {
+    "item": "glazeflan:honey_lantern"
+  }
+}

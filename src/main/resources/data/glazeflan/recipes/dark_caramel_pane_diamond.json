@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:dark_caramel_glass_diamond"
+    }
+  },
+  "result": {
+    "item": "glazeflan:dark_caramel_pane_diamond",
+    "count": 16
+  }
+}

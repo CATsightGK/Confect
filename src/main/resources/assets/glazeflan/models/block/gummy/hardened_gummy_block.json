@@ -1,0 +1,7 @@
+﻿{
+  "parent": "block/leaves",
+  "textures": {
+    "all": "glazeflan:block/gummy_block_solid"
+  }
+}
+

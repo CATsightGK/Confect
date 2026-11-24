@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "glazeflan:block/pink_cream_leaves"
+      }
+    }
+  ]
+}

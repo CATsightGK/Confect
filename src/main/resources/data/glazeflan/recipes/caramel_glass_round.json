@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "glazeflan:caramel_glass"
+    }
+  ],
+  "result": {
+    "item": "glazeflan:caramel_glass_round"
+  }
+}

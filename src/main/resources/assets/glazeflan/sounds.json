@@ -1,0 +1,10 @@
+{
+  "records.cd-1": {"category": "record","sounds": [{"name": "glazeflan:records/cd-1","stream": true}]},
+  "records.cd-2": {"category": "record","sounds": [{"name": "glazeflan:records/cd-2","stream": true}]},
+  "records.cd-3": {"category": "record","sounds": [{"name": "glazeflan:records/cd-3","stream": true}]},
+  "records.cd-4": {"category": "record","sounds": [{"name": "glazeflan:records/cd-4","stream": true}]},
+  "dig.jelly": {"category": "block","sounds": [{"name": "glazeflan:dig/jelly1","stream": false},{"name": "glazeflan:dig/jelly2","stream": false}]},
+  "mob.nessie": {"category": "neutral","sounds": [{"name": "glazeflan:mob/nessie1"},{"name": "glazeflan:mob/nessie2"},{"name": "glazeflan:mob/nessie3"}]},
+  "mob.nessiehurt": {"category": "neutral","sounds": [{"name": "glazeflan:mob/nessiehurt"}]},
+  "step.jelly": {"category": "neutral","sounds": [{"name": "glazeflan:step/jelly1","stream": false},{"name": "glazeflan:step/jelly2","stream": false},{"name": "glazeflan:step/jelly3","stream": false},{"name": "glazeflan:step/jelly4","stream": false}]}
+}

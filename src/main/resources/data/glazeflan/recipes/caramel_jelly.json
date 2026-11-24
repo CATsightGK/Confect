@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "glazeflan:caramel_king_jelly_ball"
+    }
+  },
+  "result": {
+    "item": "glazeflan:caramel_jelly"
+  }
+}

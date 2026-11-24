@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#$#",
+    "#$#",
+    "#$#"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:waffle_nugget"
+    },
+    "$": {
+      "item": "glazeflan:nougat_powder"
+    }
+  },
+  "result": {
+    "item": "glazeflan:dynamite",
+    "count": 3
+  }
+}

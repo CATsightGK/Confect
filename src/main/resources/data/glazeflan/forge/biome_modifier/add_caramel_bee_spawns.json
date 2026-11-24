@@ -1,0 +1,23 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "glazeflan:caramel_forest",
+    "glazeflan:chocolate_forest",
+    "glazeflan:cotton_candy_plains",
+    "glazeflan:gummy_swamp",
+    "glazeflan:sugar_cold_forest",
+    "glazeflan:sugar_forest",
+    "glazeflan:sugar_hell_mountains",
+    "glazeflan:sugar_mountains",
+    "glazeflan:sugar_plains",
+    "glazeflan:hard_candy_plains",
+    "glazeflan:sugar_river",
+    "glazeflan:white_chocolate_river"
+  ],
+  "spawners": {
+    "type": "glazeflan:caramel_bee",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

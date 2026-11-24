@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "glazeflan:block/matcha_cake_roll_end",
+        "side": "glazeflan:block/matcha_cake_roll_side"
+    }
+}

@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:candy_cane"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.candy_cane.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.candy_cane.desc"
+    }
+  },
+  "parent": "glazeflan:candy_world",
+  "criteria": {
+    "candy_cane": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:candy_cane"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

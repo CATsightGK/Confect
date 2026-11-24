@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": ["##", "##"],
+  "key": {
+    "#": { "item": "glazeflan:pink_crystallized_sugar" }
+  },
+  "result": {
+    "item": "glazeflan:smooth_pink_sugar",
+    "count": 3
+  }
+}

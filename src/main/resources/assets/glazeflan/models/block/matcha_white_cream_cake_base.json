@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "glazeflan:block/matcha_cake_base",
+    "side": "glazeflan:block/matcha_white_cream_cake_base_side",
+    "top": "glazeflan:block/matcha_cake_base"
+  }
+}

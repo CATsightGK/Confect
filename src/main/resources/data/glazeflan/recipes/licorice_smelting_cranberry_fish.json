@@ -1,0 +1,8 @@
+{
+  "type": "glazeflan:licorice_smelting",
+  "category": "food",
+  "ingredient": { "item": "glazeflan:cranberry_fish" },
+  "result": { "item": "glazeflan:cranberry_fish_cooked" },
+  "experience": 0.7,
+  "cookingtime": 200
+}

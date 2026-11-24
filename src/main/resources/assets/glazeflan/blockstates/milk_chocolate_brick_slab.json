@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=top": {
+      "model": "glazeflan:block/chocolate/milk_chocolate_brick_slab_top"
+    },
+    "type=bottom": {
+      "model": "glazeflan:block/chocolate/milk_chocolate_brick_slab"
+    },
+    "type=double": {
+      "model": "glazeflan:block/chocolate/milk_chocolate_brick"
+    }
+  }
+}

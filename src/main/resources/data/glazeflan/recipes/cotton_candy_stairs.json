@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "glazeflan:cotton_candy_block"
+    }
+  },
+  "result": {
+    "item": "glazeflan:cotton_candy_stairs",
+    "count": 6
+  }
+}

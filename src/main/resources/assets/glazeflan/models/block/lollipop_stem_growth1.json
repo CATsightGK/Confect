@@ -1,0 +1,6 @@
+{
+    "parent": "block/crop",
+    "textures": {
+        "crop": "glazeflan:block/lollipop_stem.0"
+    }
+}

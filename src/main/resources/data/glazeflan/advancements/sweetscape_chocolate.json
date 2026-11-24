@@ -1,0 +1,38 @@
+{
+  "parent": "glazeflan:candy_world",
+  "display": {
+    "icon": {
+      "item": "glazeflan:milk_chocolate_bar"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.sweetscape_chocolate.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.sweetscape_chocolate.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_chocolate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:milk_chocolate_bar",
+              "glazeflan:white_chocolate_bar",
+              "glazeflan:dark_chocolate_bar"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_chocolate"
+    ]
+  ]
+}

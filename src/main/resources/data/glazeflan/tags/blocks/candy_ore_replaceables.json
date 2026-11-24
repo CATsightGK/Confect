@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stone",
+    "glazeflan:chocolate_stone",
+    "glazeflan:crystallized_sugar"
+  ]
+}

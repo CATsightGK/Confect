@@ -1,0 +1,6 @@
+{
+  "parent": "glazeflan:item/candy_cane",
+  "textures": {
+    "layer0": "glazeflan:item/candy_cane_red_green"
+  }
+}

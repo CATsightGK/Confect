@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:honeycomb"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.honeycomb.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.honeycomb.desc"
+    }
+  },
+  "parent": "glazeflan:craft_sugar_factory",
+  "criteria": {
+    "honeycomb": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:honeycomb"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

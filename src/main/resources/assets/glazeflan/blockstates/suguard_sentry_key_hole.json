@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                               "model":  "glazeflan:block/suguard_sentry_key_hole"
+                           }
+                 }
+}

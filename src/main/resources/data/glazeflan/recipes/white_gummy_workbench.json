@@ -1,0 +1,19 @@
+﻿{
+    "key":  {
+                "#":  {
+                          "item":  "glazeflan:white_gummy_worm_block"
+                      },
+                "@":  {
+                          "item":  "glazeflan:white_gummy"
+                      }
+            },
+    "category":  "misc",
+    "pattern":  [
+                    "@@",
+                    "##"
+                ],
+    "result":  {
+                   "item":  "glazeflan:white_gummy_workbench"
+               },
+    "type":  "minecraft:crafting_shaped"
+}

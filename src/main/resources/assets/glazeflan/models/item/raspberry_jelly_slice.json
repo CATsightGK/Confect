@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "glazeflan:item/raspberry_jelly_slice"
+  }
+}

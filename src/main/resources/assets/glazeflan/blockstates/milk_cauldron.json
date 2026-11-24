@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "level=1": { "model": "glazeflan:block/milk_cauldron_level1" },
+    "level=2": { "model": "glazeflan:block/milk_cauldron_level2" },
+    "level=3": { "model": "glazeflan:block/milk_cauldron_full" }
+  }
+}

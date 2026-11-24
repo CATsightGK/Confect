@@ -1,0 +1,6 @@
+{
+    "parent": "glazeflan:block/candy_lily",
+    "textures": {
+        "texture": "glazeflan:block/marshmallow_slice"
+    }
+}

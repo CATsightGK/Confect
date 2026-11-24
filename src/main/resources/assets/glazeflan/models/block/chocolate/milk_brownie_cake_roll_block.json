@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "glazeflan:block/milk_brownie_cake_roll",
+    "side": "glazeflan:block/milk_brownie_cake_roll_side"
+  }
+}

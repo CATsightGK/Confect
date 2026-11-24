@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "glazeflan:gummy"
+    }
+  ],
+  "result": {
+    "item": "glazeflan:gummy_ball"
+  }
+}

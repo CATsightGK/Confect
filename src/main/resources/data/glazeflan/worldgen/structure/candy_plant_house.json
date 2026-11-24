@@ -1,0 +1,8 @@
+{
+  "type": "glazeflan:feature_locator",
+  "biomes": "#glazeflan:candy_house_biomes",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "feature": "glazeflan:candy_plant_house"
+}

@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:lollipop"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.heal_candy_wolf.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.heal_candy_wolf.desc"
+    }
+  },
+  "parent": "glazeflan:plant_lollipop",
+  "criteria": {
+    "heal_animal": {
+      "trigger": "glazeflan:heal_candy_wolf"
+    }
+  }
+}

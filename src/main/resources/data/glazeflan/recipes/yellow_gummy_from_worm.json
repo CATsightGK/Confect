@@ -1,0 +1,13 @@
+﻿{
+    "ingredients":  [
+                        {
+                            "item":  "glazeflan:yellow_gummy_worm"
+                        }
+                    ],
+    "category":  "misc",
+    "result":  {
+                   "count":  3,
+                   "item":  "glazeflan:yellow_gummy"
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

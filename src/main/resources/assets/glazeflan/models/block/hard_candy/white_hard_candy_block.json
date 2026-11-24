@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "glazeflan:block/hard_candy_block_white_top",
+    "side": "glazeflan:block/hard_candy_block_white",
+    "particle": "glazeflan:block/hard_candy_block_white"
+  }
+}
+

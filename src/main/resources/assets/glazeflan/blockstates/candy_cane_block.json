@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "axis=y":  { "model": "glazeflan:block/candy_cane_block" },
+        "axis=z":   { "model": "glazeflan:block/candy_cane_block", "x": 90 },
+        "axis=x":   { "model": "glazeflan:block/candy_cane_block", "x": 90, "y": 90 }
+    }
+}

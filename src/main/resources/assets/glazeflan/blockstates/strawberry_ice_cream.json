@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                               "model":  "glazeflan:block/strawberry_ice_cream"
+                           }
+                 }
+}

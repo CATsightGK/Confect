@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "glazeflan:licorice_ore"
+    },
+    "title": {
+      "translate": "advancements.glazeflan.licorice.title"
+    },
+    "description": {
+      "translate": "advancements.glazeflan.licorice.desc"
+    }
+  },
+  "parent": "glazeflan:candy_world",
+  "criteria": {
+    "licorice": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "glazeflan:licorice"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

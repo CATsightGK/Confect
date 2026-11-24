@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                               "model":  "glazeflan:block/suguard_boss_key_hole"
+                           }
+                 }
+}
