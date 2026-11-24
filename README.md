@@ -1,5 +1,7 @@
 # ProjectC:GlazeFlan
 
+ProjectC:GlazeFlan 的前身是「糖果世界拓展版」（CandyCraft Extended Edition）。
+
 Standalone Forge 1.20.1 candy-dimension mod with roots in CandyCraft.
 
 - `src/main/java/` contains editable Java code.
