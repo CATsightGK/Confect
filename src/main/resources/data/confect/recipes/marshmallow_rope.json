@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " P ",
+    " P ",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "confect:marshmallow_planks"
+    }
+  },
+  "result": {
+    "item": "confect:marshmallow_rope"
+  },
+  "show_notification": true
+}

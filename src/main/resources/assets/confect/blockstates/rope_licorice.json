@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "metadata=0": { "model": "confect:block/rope_licorice" },
+    "metadata=1": { "model": "confect:block/rope_licorice" },
+    "metadata=2": { "model": "confect:block/rope_licorice" },
+    "metadata=3": { "model": "confect:block/rope_licorice" }
+  }
+}

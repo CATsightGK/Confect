@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "confect:block/candy_soil_white",
+    "side": "confect:block/chocolate_covered_white_brownie_side",
+    "top": "confect:block/chocolate_block_milk",
+    "particle": "confect:block/candy_soil_white"
+  }
+}
+

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "confect:block/porous_biscuit_slice"
+    },
+    "waterlogged=true": {
+      "model": "confect:block/porous_biscuit_slice"
+    }
+  }
+}

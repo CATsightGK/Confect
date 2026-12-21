@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "confect:flour",
+    "confect:ice_cream",
+    "confect:pudding",
+    "confect:candy_farmland",
+    "confect:candy_grass_block",
+    "confect:chocolate_covered_white_brownie",
+    "confect:dark_candy_grass_block",
+    "confect:red_gummy_block",
+    "confect:red_hardened_gummy_block"
+  ]
+}

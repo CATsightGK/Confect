@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "confect:block/cotton_candy_sapling"
+  }
+}
+

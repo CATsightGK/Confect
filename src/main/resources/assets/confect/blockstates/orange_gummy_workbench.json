@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "confect:block/gummy/gummy_workbench"
+      }
+    ]
+  }
+}
+

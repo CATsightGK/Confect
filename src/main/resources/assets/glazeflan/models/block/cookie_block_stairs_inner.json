@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "glazeflan:block/cookie_block",
-    "side": "glazeflan:block/cookie_block",
-    "top": "glazeflan:block/cookie_block"
-  }
-}

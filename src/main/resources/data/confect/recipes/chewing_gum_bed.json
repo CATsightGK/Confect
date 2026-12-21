@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "PPP"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:chewing_gum_block"
+    },
+    "P": {
+      "tag": "confect:marshmallow_planks"
+    }
+  },
+  "result": {
+    "item": "confect:chewing_gum_bed_block"
+  }
+}

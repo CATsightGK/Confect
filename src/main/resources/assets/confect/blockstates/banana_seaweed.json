@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "metadata=0": { "model": "confect:block/banana_seaweed" },
+    "metadata=1": { "model": "confect:block/banana_seaweed" },
+    "metadata=2": { "model": "confect:block/banana_seaweed" },
+    "metadata=3": { "model": "confect:block/banana_seaweed" }
+  }
+}

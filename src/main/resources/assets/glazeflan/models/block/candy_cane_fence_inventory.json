@@ -1,8 +1,0 @@
-{
-    "parent": "minecraft:block/fence_inventory",
-    "textures": {
-		"top": "glazeflan:block/candy_cane_top",
-		"bottom": "glazeflan:block/candy_cane_top",
-        "texture": "glazeflan:block/candy_cane_side"
-    }
-}

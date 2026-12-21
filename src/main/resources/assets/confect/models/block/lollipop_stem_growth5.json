@@ -1,0 +1,6 @@
+{
+    "parent": "block/crop",
+    "textures": {
+        "crop": "confect:block/lollipop_stem.2"
+    }
+}

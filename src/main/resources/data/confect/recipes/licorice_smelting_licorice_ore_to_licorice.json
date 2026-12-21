@@ -1,0 +1,12 @@
+{
+  "type": "confect:licorice_smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "confect:licorice_ore"
+  },
+  "result": {
+    "item": "confect:licorice"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "confect:red_gummy_block",
+    "confect:orange_gummy_block",
+    "confect:yellow_gummy_block",
+    "confect:white_gummy_block",
+    "confect:green_gummy_block"
+  ]
+}

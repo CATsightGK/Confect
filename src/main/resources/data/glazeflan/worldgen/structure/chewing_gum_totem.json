@@ -1,8 +1,0 @@
-{
-  "type": "glazeflan:feature_locator",
-  "biomes": "#glazeflan:candy_world",
-  "step": "surface_structures",
-  "spawn_overrides": {},
-  "terrain_adaptation": "none",
-  "feature": "glazeflan:chewing_gum_totem"
-}

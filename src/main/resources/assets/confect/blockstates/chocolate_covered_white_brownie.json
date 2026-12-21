@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "confect:block/chocolate/chocolate_covered_white_brownie"
+      },
+      {
+        "model": "confect:block/chocolate/chocolate_covered_white_brownie_mirrored"
+      },
+      {
+        "model": "confect:block/chocolate/chocolate_covered_white_brownie",
+        "y": 180
+      },
+      {
+        "model": "confect:block/chocolate/chocolate_covered_white_brownie_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

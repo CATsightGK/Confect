@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "glazeflan:dragibus_crops",
-    "glazeflan:lollipop_plant"
+    "confect:dragibus_crops",
+    "confect:lollipop_plant"
   ]
 }

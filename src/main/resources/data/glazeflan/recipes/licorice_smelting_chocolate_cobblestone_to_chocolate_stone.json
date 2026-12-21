@@ -1,8 +1,0 @@
-{
-  "type": "glazeflan:licorice_smelting",
-  "category": "blocks",
-  "ingredient": { "item": "glazeflan:chocolate_cobblestone" },
-  "result": { "item": "glazeflan:chocolate_stone" },
-  "experience": 0.7,
-  "cookingtime": 200
-}

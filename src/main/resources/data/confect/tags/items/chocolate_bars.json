@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#confect:chocolate_bars/milk",
+    "#confect:chocolate_bars/white",
+    "#confect:chocolate_bars/dark",
+    "#confect:chocolate_bars/ruby"
+  ]
+}

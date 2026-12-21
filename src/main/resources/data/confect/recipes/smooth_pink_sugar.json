@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:pink_crystallized_sugar"
+    }
+  },
+  "result": {
+    "item": "confect:smooth_pink_sugar",
+    "count": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "confect:block/hard_candy_block_white_green_top",
+    "side": "confect:block/hard_candy_block_white_green",
+    "particle": "confect:block/hard_candy_block_white_green"
+  }
+}
+

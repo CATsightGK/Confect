@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#confect:gummy_worms/green",
+    "#confect:gummy_worms/orange",
+    "#confect:gummy_worms/red",
+    "#confect:gummy_worms/white",
+    "#confect:gummy_worms/yellow"
+  ]
+}

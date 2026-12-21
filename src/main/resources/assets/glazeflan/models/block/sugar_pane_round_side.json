@@ -1,8 +1,0 @@
-{
-  "render_type": "minecraft:translucent",
-  "parent": "minecraft:block/template_glass_pane_side",
-  "textures": {
-    "pane": "glazeflan:block/sugar_pane_1",
-    "edge": "glazeflan:block/sugar_pane_edge"
-  }
-}

@@ -1,6 +1,0 @@
-{
-    "variants": {
-        "axis=z": { "model": "glazeflan:block/candy_portal_ew" },
-        "axis=x": { "model": "glazeflan:block/candy_portal_ns" }
-    }
-}

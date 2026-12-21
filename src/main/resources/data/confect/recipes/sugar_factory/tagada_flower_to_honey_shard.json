@@ -1,0 +1,13 @@
+{
+  "type": "confect:sugar_factory",
+  "ingredient": {
+    "item": "confect:fraise_tagada_flower"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "confect:honey_shard",
+    "count": 1
+  },
+  "processing_time": 240,
+  "factory": "both"
+}

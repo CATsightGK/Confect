@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "confect:licorice_ore"
+  },
+  "result": "confect:licorice",
+  "experience": 1.0,
+  "cookingtime": 200
+}

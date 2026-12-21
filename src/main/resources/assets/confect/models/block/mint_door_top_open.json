@@ -1,0 +1,8 @@
+{
+    "parent":  "minecraft:block/door_top_left_open",
+    "textures":  {
+                     "bottom":  "confect:block/mint_door_bottom",
+                     "top":  "confect:block/mint_door_top"
+                 }
+}
+

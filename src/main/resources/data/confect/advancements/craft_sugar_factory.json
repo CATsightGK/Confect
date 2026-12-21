@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:sugar_factory"
+    },
+    "title": {
+      "translate": "advancements.confect.sugar_factory.title"
+    },
+    "description": {
+      "translate": "advancements.confect.sugar_factory.desc"
+    },
+    "frame": "goal"
+  },
+  "parent": "confect:craft_stick",
+  "criteria": {
+    "sugar_factory": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:sugar_factory"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "confect:sugar_factory"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sugar_factory",
+      "recipe"
+    ]
+  ]
+}

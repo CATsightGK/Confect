@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "confect:cranberry_fish"
+  },
+  "result": "confect:cranberry_fish_cooked",
+  "experience": 0.7,
+  "cookingtime": 200
+}

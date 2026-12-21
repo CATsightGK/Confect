@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#%#",
+    "%$%",
+    "#%#"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:licorice"
+    },
+    "%": {
+      "item": "confect:marshmallow_stick"
+    },
+    "$": {
+      "item": "confect:candy_cane_wall"
+    }
+  },
+  "result": {
+    "item": "confect:sugar_factory"
+  }
+}

@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "cross":  "glazeflan:block/sweet_grass.1"
-                 },
-    "parent":  "minecraft:block/cross"
-}

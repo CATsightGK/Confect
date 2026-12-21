@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "confect:block/honey_lantern"
+    },
+    "hanging=true": {
+      "model": "confect:block/honey_lantern_hanging"
+    }
+  }
+}

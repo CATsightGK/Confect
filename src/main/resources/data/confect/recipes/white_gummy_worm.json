@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "confect:white_gummy"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "  #",
+    " # ",
+    "#  "
+  ],
+  "result": {
+    "item": "confect:white_gummy_worm"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "confect:sugar_factory",
+  "ingredient": {
+    "item": "confect:nougat_block"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "confect:nougat_head",
+    "count": 1
+  },
+  "processing_time": 240,
+  "factory": "advanced"
+}

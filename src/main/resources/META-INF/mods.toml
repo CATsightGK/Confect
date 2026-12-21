@@ -3,29 +3,29 @@ loaderVersion="[47,)"
 license="All Rights Reserved"
 
 [[mods]]
-modId="glazeflan"
+modId="confect"
 version="@modVersion@"
-displayName="ProjectC:GlazeFlan"
-displayURL="https://www.curseforge.com/minecraft/mc-mods/candycraft-extendededition"
-authors="Valentin4311, Cryptic Mushroom, GPT-5 Codex"
-description='''A standalone candy-dimension mod for Forge 1.20.1 that brings together content and design from multiple mods. CandyCraft is one of its roots.'''
+displayName="Confect"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/confect"
+authors="CATsightGK"
+description='''A standalone candy-dimension mod for Forge 1.20.1 with a unified Confect identity.'''
 logoFile="logo.png"
 
-[[dependencies.glazeflan]]
+[[dependencies.confect]]
 modId="forge"
 mandatory=true
 versionRange="[47,)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.glazeflan]]
+[[dependencies.confect]]
 modId="minecraft"
 mandatory=true
 versionRange="[1.20.1,1.21)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.glazeflan]]
+[[dependencies.confect]]
 modId="jade"
 mandatory=false
 versionRange="[11.0.0,)"

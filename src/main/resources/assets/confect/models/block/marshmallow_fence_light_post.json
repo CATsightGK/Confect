@@ -1,0 +1,6 @@
+{
+  "parent": "confect:block/fence_post",
+  "textures": {
+    "texture": "confect:block/marshmallow_planks.2"
+  }
+}

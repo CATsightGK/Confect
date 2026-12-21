@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "facing=north": { "model": "glazeflan:block/licorice_furnace" },
-    "facing=east": { "model": "glazeflan:block/licorice_furnace", "y": 90 },
-    "facing=south": { "model": "glazeflan:block/licorice_furnace", "y": 180 },
-    "facing=west": { "model": "glazeflan:block/licorice_furnace", "y": 270 }
-  }
-}

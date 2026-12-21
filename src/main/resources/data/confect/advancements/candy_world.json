@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:marshmallow_log"
+    },
+    "title": {
+      "translate": "advancements.confect.candy_world.title"
+    },
+    "description": {
+      "translate": "advancements.confect.candy_world.desc"
+    },
+    "frame": "goal"
+  },
+  "parent": "confect:root",
+  "criteria": {
+    "travel_to_dim": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "confect:candy_world"
+      }
+    }
+  }
+}

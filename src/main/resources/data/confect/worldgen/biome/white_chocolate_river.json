@@ -1,0 +1,74 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 16636119,
+    "fog_color": 16767191,
+    "water_color": 16773580,
+    "water_fog_color": 16773580,
+    "grass_color": 16759756,
+    "foliage_color": 16759756
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "confect:cotton_candy_spider",
+        "weight": 100,
+        "minCount": 4,
+        "maxCount": 4
+      },
+      {
+        "type": "confect:candy_creeper",
+        "weight": 100,
+        "minCount": 8,
+        "maxCount": 15
+      },
+      {
+        "type": "confect:suguard",
+        "weight": 100,
+        "minCount": 4,
+        "maxCount": 4
+      }
+    ],
+    "water_ambient": [
+      {
+        "type": "confect:candy_fish",
+        "weight": 50,
+        "minCount": 4,
+        "maxCount": 4
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "confect:honey_dungeon"
+    ],
+    [],
+    [],
+    [
+      "confect:ore_honey",
+      "confect:ore_licorice",
+      "confect:ore_jelly",
+      "confect:ore_nougat",
+      "confect:ore_pez",
+      "confect:ore_lapis",
+      "confect:ore_chocolate_copper_slot",
+      "confect:ore_sweetscape_sugar_cookie",
+      "confect:ore_sweetscape_teleporter",
+      "confect:ore_sweetscape_sugar_sand"
+    ],
+    [],
+    [],
+    [
+      "confect:candy_grass",
+      "confect:candy_seaweed"
+    ],
+    []
+  ]
+}

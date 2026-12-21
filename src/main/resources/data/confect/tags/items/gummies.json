@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#confect:gummys/green",
+    "#confect:gummys/orange",
+    "#confect:gummys/red",
+    "#confect:gummys/white",
+    "#confect:gummys/yellow"
+  ]
+}

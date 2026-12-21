@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "confect:block/pink_cream_leaves"
+      }
+    }
+  ]
+}

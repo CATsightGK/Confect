@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "confect:block/ice_cream.2",
+                     "top":  "confect:block/ice_cream.2",
+                     "side":  "confect:block/ice_cream.2"
+                 },
+    "parent":  "minecraft:block/slab"
+}

@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "category": "blocks",
-  "ingredient": { "item": "glazeflan:flour" },
-  "result": "glazeflan:pudding",
-  "experience": 0.7,
-  "cookingtime": 200
-}

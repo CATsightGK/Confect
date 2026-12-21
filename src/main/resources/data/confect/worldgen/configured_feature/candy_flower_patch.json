@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 5,
+    "xz_spread": 3,
+    "y_spread": 0,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "data": {
+                  "Name": "confect:fraise_tagada_flower",
+                  "Properties": {
+                    "metadata": "0"
+                  }
+                },
+                "weight": 8
+              },
+              {
+                "data": {
+                  "Name": "confect:acid_mint_flower",
+                  "Properties": {
+                    "metadata": "0"
+                  }
+                },
+                "weight": 8
+              },
+              {
+                "data": {
+                  "Name": "confect:sugar_essence_flower",
+                  "Properties": {
+                    "metadata": "0"
+                  }
+                },
+                "weight": 1
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:air"
+                ]
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ],
+                "blocks": [
+                  "confect:pudding",
+                  "confect:flour",
+                  "confect:candy_farmland"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

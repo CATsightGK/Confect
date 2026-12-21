@@ -1,8 +1,0 @@
-{
-    "parent": "glazeflan:block/wall_ns",
-    "textures": {
-		"top": "glazeflan:block/candy_cane_top",
-		"bottom": "glazeflan:block/candy_cane_top",
-        "wall": "glazeflan:block/candy_cane_side_wall"
-    }
-}

@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "confect:block/grenadine"
+    },
+    "level=1": {
+      "model": "confect:block/grenadine"
+    },
+    "level=2": {
+      "model": "confect:block/grenadine"
+    },
+    "level=3": {
+      "model": "confect:block/grenadine"
+    },
+    "level=4": {
+      "model": "confect:block/grenadine"
+    },
+    "level=5": {
+      "model": "confect:block/grenadine"
+    },
+    "level=6": {
+      "model": "confect:block/grenadine"
+    },
+    "level=7": {
+      "model": "confect:block/grenadine"
+    },
+    "level=8": {
+      "model": "confect:block/grenadine"
+    },
+    "level=9": {
+      "model": "confect:block/grenadine"
+    },
+    "level=10": {
+      "model": "confect:block/grenadine"
+    },
+    "level=11": {
+      "model": "confect:block/grenadine"
+    },
+    "level=12": {
+      "model": "confect:block/grenadine"
+    },
+    "level=13": {
+      "model": "confect:block/grenadine"
+    },
+    "level=14": {
+      "model": "confect:block/grenadine"
+    },
+    "level=15": {
+      "model": "confect:block/grenadine"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:chocolate_coin"
+    },
+    "title": {
+      "translate": "advancements.confect.chocolate_coin.title"
+    },
+    "description": {
+      "translate": "advancements.confect.chocolate_coin.desc"
+    }
+  },
+  "parent": "confect:craft_sugar_factory",
+  "criteria": {
+    "chocolate_coin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:chocolate_coin"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

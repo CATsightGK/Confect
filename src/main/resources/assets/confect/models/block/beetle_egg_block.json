@@ -1,0 +1,7 @@
+{
+  "parent": "confect:block/candy_egg",
+  "textures": {
+    "particle": "confect:block/beetle_egg",
+    "all": "confect:block/beetle_egg"
+  }
+}

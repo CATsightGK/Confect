@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "confect:green_gummy_worm_block"
+    },
+    "@": {
+      "item": "confect:green_gummy"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "@@",
+    "##"
+  ],
+  "result": {
+    "item": "confect:green_gummy_workbench"
+  },
+  "type": "minecraft:crafting_shaped"
+}

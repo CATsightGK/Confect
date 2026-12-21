@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#@",
+    "@#"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:white_hard_candy"
+    },
+    "@": {
+      "item": "confect:yellow_hard_candy"
+    }
+  },
+  "result": {
+    "item": "confect:white_yellow_hard_candy_block"
+  }
+}

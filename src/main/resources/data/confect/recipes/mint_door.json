@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:mint_ice_cream"
+    }
+  },
+  "result": {
+    "item": "confect:mint_door",
+    "count": 3
+  }
+}

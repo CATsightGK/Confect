@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "confect:dark_chocolate_brick"
+  },
+  "result": "confect:dark_chocolate_brick_wall",
+  "count": 1
+}

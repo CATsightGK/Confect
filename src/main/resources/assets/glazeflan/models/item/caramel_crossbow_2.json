@@ -1,6 +1,0 @@
-{
-    "parent": "glazeflan:item/caramel_crossbow",
-    "textures": {
-        "layer0": "glazeflan:item/caramel_crossbow_1"
-    }
-}

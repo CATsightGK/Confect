@@ -1,0 +1,11 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": [
+    "confect:sugar_oceans",
+    "confect:ice_cream_plains",
+    "confect:ice_cream_sky_mountains"
+  ],
+  "entity_types": [
+    "confect:caramel_bee"
+  ]
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "glazeflan:block/chocolate_brick_milk",
-    "top": "glazeflan:block/chocolate_brick_milk",
-    "side": "glazeflan:block/chocolate_brick_milk"
-  }
-}

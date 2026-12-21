@@ -1,11 +1,11 @@
 {
   "replace": false,
   "values": [
-    "glazeflan:smooth_pink_sugar",
-    "glazeflan:smooth_pink_sugar_stairs",
-    "glazeflan:smooth_pink_sugar_slab",
-    "glazeflan:pink_sugar_brick",
-    "glazeflan:pink_sugar_brick_stairs",
-    "glazeflan:pink_sugar_brick_slab"
+    "confect:smooth_pink_sugar",
+    "confect:smooth_pink_sugar_stairs",
+    "confect:smooth_pink_sugar_slab",
+    "confect:pink_sugar_brick",
+    "confect:pink_sugar_brick_stairs",
+    "confect:pink_sugar_brick_slab"
   ]
 }

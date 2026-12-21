@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "confect:block/marshmallow_planks.1",
+                     "top":  "confect:block/marshmallow_planks.1",
+                     "side":  "confect:block/marshmallow_planks.1"
+                 },
+    "parent":  "minecraft:block/slab_top"
+}

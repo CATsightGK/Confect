@@ -1,0 +1,19 @@
+{
+  "key": {
+    "#": {
+      "item": "confect:wafer_stick_block"
+    },
+    "@": {
+      "item": "confect:white_chocolate_bar"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "@@",
+    "##"
+  ],
+  "result": {
+    "item": "confect:white_chocolate_workbench"
+  },
+  "type": "minecraft:crafting_shaped"
+}

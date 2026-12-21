@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "glazeflan:candy_cane_wall",
-    "glazeflan:chocolate_cobblestone_wall",
-    "glazeflan:milk_chocolate_brick_wall",
-    "glazeflan:white_chocolate_brick_wall",
-    "glazeflan:dark_chocolate_brick_wall",
-    "glazeflan:sugar_block_wall",
-    "glazeflan:sugar_brick_wall"
+    "confect:candy_cane_wall",
+    "confect:chocolate_cobblestone_wall",
+    "confect:milk_chocolate_brick_wall",
+    "confect:white_chocolate_brick_wall",
+    "confect:dark_chocolate_brick_wall",
+    "confect:sugar_block_wall",
+    "confect:sugar_brick_wall"
   ]
 }

@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "category": "food",
-  "ingredient": { "item": "glazeflan:cranberry_fish" },
-  "result": "glazeflan:cranberry_fish_cooked",
-  "experience": 0.7,
-  "cookingtime": 200
-}

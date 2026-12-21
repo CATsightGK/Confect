@@ -1,9 +1,0 @@
-{
-  "parent": "glazeflan:block/marshmallow_chest",
-  "textures": {
-    "side": "glazeflan:block/chest_side_light",
-    "top": "glazeflan:block/chest_top_light",
-    "lock_side": "glazeflan:block/lock_side_light",
-    "lock_top": "glazeflan:block/lock_top_light"
-  }
-}

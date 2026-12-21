@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "confect:block/wafer_stick_block"
+    },
+    "axis=x": {
+      "model": "confect:block/wafer_stick_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "confect:block/wafer_stick_block",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "confect:block/caramel"
+    },
+    "level=1": {
+      "model": "confect:block/caramel"
+    },
+    "level=2": {
+      "model": "confect:block/caramel"
+    },
+    "level=3": {
+      "model": "confect:block/caramel"
+    },
+    "level=4": {
+      "model": "confect:block/caramel"
+    },
+    "level=5": {
+      "model": "confect:block/caramel"
+    },
+    "level=6": {
+      "model": "confect:block/caramel"
+    },
+    "level=7": {
+      "model": "confect:block/caramel"
+    },
+    "level=8": {
+      "model": "confect:block/caramel"
+    },
+    "level=9": {
+      "model": "confect:block/caramel"
+    },
+    "level=10": {
+      "model": "confect:block/caramel"
+    },
+    "level=11": {
+      "model": "confect:block/caramel"
+    },
+    "level=12": {
+      "model": "confect:block/caramel"
+    },
+    "level=13": {
+      "model": "confect:block/caramel"
+    },
+    "level=14": {
+      "model": "confect:block/caramel"
+    },
+    "level=15": {
+      "model": "confect:block/caramel"
+    }
+  }
+}

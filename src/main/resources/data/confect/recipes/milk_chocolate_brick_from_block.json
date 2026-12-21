@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "confect:milk_chocolate_block"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "count": 4,
+    "item": "confect:milk_chocolate_brick"
+  },
+  "type": "minecraft:crafting_shaped"
+}

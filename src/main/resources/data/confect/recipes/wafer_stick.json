@@ -1,0 +1,20 @@
+{
+  "key": {
+    "C": {
+      "tag": "confect:chocolate_bars"
+    },
+    "W": {
+      "tag": "forge:crops/wheat"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "WW",
+    "WC"
+  ],
+  "result": {
+    "count": 3,
+    "item": "confect:wafer_stick"
+  },
+  "type": "minecraft:crafting_shaped"
+}

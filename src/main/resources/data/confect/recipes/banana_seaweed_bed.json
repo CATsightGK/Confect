@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "PPP"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:banana_block"
+    },
+    "P": {
+      "tag": "confect:marshmallow_planks"
+    }
+  },
+  "result": {
+    "item": "confect:banana_seaweed_bed_block"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:lollipop_seeds"
+    },
+    "title": {
+      "translate": "advancements.confect.lollipop_plant.title"
+    },
+    "description": {
+      "translate": "advancements.confect.lollipop_plant.description"
+    }
+  },
+  "parent": "confect:plant_dragibus",
+  "criteria": {
+    "lollipop_plant": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "confect:lollipop_plant"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "particle": "glazeflan:block/liquid_candy_still",
-    "all": "glazeflan:block/liquid_candy_still"
-  }
-}

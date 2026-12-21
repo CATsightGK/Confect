@@ -1,8 +1,0 @@
-{
-    "variants": {
-        "type=0": { "model": "glazeflan:block/ice_cream.0" },
-		"type=1": { "model": "glazeflan:block/ice_cream.1" },
-		"type=2": { "model": "glazeflan:block/ice_cream.2" },
-		"type=3": { "model": "glazeflan:block/ice_cream.3" }
-    }
-}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "item": "confect:red_green_hard_candy"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "item": "confect:red_green_hard_candy_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

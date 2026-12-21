@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "HHH",
+    "HTH",
+    "HHH"
+  ],
+  "key": {
+    "H": {
+      "item": "confect:honey_shard"
+    },
+    "T": {
+      "item": "confect:honey_torch"
+    }
+  },
+  "result": {
+    "item": "confect:honey_lantern"
+  }
+}

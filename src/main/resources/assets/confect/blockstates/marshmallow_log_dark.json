@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "confect:block/marshmallow_log.1"
+    },
+    "axis=z": {
+      "model": "confect:block/marshmallow_log_side.1",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "confect:block/marshmallow_log_side.1",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

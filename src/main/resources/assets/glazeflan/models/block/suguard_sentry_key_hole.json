@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "all":  "glazeflan:block/suguard_sentry_key_hole"
-                 },
-    "parent":  "minecraft:block/cube_all"
-}

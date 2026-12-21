@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "confect:caramel_pane_round"
+    }
+  ],
+  "result": {
+    "item": "confect:caramel_pane_diamond"
+  }
+}

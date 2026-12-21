@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:rock_candy"
+    }
+  },
+  "result": {
+    "item": "confect:crystallized_sugar"
+  }
+}

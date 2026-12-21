@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:marshmallow_planks"
+    }
+  },
+  "result": {
+    "item": "confect:marshmallow_stairs",
+    "count": 6
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "confect:block/marshmallow_chest" },
+    "facing=east": { "model": "confect:block/marshmallow_chest", "y": 90 },
+    "facing=south": { "model": "confect:block/marshmallow_chest", "y": 180 },
+    "facing=west": { "model": "confect:block/marshmallow_chest", "y": 270 }
+  }
+}

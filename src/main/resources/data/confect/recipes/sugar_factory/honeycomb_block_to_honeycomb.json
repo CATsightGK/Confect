@@ -1,0 +1,13 @@
+{
+  "type": "confect:sugar_factory",
+  "ingredient": {
+    "item": "confect:honeycomb_block"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "confect:honeycomb",
+    "count": 1
+  },
+  "processing_time": 240,
+  "factory": "both"
+}

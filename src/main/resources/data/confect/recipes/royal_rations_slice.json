@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "confect:royal_rations"
+    }
+  ],
+  "result": {
+    "item": "confect:royal_rations_slice"
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "variants":  {
+                     "type=bottom,waterlogged=false":  {
+                                                           "model": "confect:block/half_slab_raspberry_cotton_candy"
+                                                       },
+                     "type=top,waterlogged=false":  {
+                                                        "model": "confect:block/upper_slab_raspberry_cotton_candy"
+                                                    },
+                     "type=double,waterlogged=false":  {
+                                                           "model": "confect:block/raspberry_cotton_candy_block"
+                                                       },
+                     "type=bottom,waterlogged=true":  {
+                                                          "model": "confect:block/half_slab_raspberry_cotton_candy"
+                                                      },
+                     "type=top,waterlogged=true":  {
+                                                       "model": "confect:block/upper_slab_raspberry_cotton_candy"
+                                                   },
+                     "type=double,waterlogged=true":  {
+                                                          "model": "confect:block/raspberry_cotton_candy_block"
+                                                      }
+                 }
+}

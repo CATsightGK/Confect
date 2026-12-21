@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "age=0": { "model": "glazeflan:block/fragile_grenadine_block" },
-    "age=1": { "model": "glazeflan:block/fragile_grenadine_block" },
-    "age=2": { "model": "glazeflan:block/fragile_grenadine_block" },
-    "age=3": { "model": "glazeflan:block/fragile_grenadine_block" }
-  }
-}

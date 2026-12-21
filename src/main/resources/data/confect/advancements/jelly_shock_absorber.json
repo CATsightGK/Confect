@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:jelly_shock_absorber"
+    },
+    "title": {
+      "translate": "advancements.confect.jelly_shock_absorber.title"
+    },
+    "description": {
+      "translate": "advancements.confect.jelly_shock_absorber.desc"
+    },
+    "frame": "goal"
+  },
+  "parent": "confect:trampojelly",
+  "criteria": {
+    "jelly_shock_absorber": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:jelly_shock_absorber"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

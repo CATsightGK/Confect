@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=top": {
+      "model": "confect:block/marshmallow_slab_top"
+    },
+    "type=bottom": {
+      "model": "confect:block/marshmallow_slab"
+    },
+    "type=double": {
+      "model": "confect:block/marshmallow_slab_double"
+    }
+  }
+}

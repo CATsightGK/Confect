@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/door_top_right",
+    "textures": {
+        "bottom": "confect:block/marshmallow_door_light_bottom",
+        "top": "confect:block/marshmallow_door_light_top"
+    }
+}

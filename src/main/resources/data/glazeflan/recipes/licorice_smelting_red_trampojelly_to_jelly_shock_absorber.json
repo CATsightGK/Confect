@@ -1,8 +1,0 @@
-{
-  "type": "glazeflan:licorice_smelting",
-  "category": "blocks",
-  "ingredient": { "item": "glazeflan:red_trampojelly" },
-  "result": { "item": "glazeflan:jelly_shock_absorber" },
-  "experience": 0.7,
-  "cookingtime": 200
-}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P#P",
+    "P#P"
+  ],
+  "key": {
+    "P": {
+      "item": "confect:marshmallow_planks_light"
+    },
+    "#": {
+      "item": "confect:marshmallow_stick"
+    }
+  },
+  "result": {
+    "item": "confect:marshmallow_fence_light",
+    "count": 3
+  }
+}

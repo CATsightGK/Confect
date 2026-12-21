@@ -1,6 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": "#glazeflan:candy_world",
-  "features": "glazeflan:chewing_gum_totem",
-  "step": "surface_structures"
-}

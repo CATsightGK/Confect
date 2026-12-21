@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "cross":  "confect:block/candy_sapling.2"
+                 },
+    "parent":  "minecraft:block/cross"
+}

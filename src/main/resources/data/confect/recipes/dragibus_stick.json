@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# ",
+    " $"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:fishing_rod"
+    },
+    "$": {
+      "item": "confect:dragibus"
+    }
+  },
+  "result": {
+    "item": "confect:dragibus_stick"
+  }
+}

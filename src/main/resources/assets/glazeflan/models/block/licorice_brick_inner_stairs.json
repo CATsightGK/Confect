@@ -1,8 +1,0 @@
-{
-    "parent": "block/inner_stairs",
-    "textures": {
-        "bottom": "glazeflan:block/licorice_brick",
-        "top": "glazeflan:block/licorice_brick",
-        "side": "glazeflan:block/licorice_brick"
-    }
-}

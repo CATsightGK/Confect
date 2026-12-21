@@ -1,8 +1,0 @@
-﻿{
-    "replace":  false,
-    "values":  [
-                   "glazeflan:crystallized_sugar_cookie_ore",
-                   "glazeflan:cookie_ore",
-                   "glazeflan:teleporter_ore"
-               ]
-}

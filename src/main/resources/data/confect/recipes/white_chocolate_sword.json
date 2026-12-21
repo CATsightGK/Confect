@@ -1,0 +1,20 @@
+{
+  "key": {
+    "W": {
+      "item": "confect:wafer_stick"
+    },
+    "B": {
+      "item": "confect:white_chocolate_bar"
+    }
+  },
+  "category": "equipment",
+  "pattern": [
+    " B ",
+    " B ",
+    " W "
+  ],
+  "result": {
+    "item": "confect:white_chocolate_sword"
+  },
+  "type": "minecraft:crafting_shaped"
+}

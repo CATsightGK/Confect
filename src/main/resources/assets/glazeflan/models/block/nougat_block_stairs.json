@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "glazeflan:block/nougat_block",
-    "side": "glazeflan:block/nougat_block",
-    "top": "glazeflan:block/nougat_block"
-  }
-}

@@ -1,0 +1,6 @@
+{
+  "parent": "confect:block/candy_bed_head_base",
+  "textures": {
+    "bed": "confect:block/candy_beds/cotton_candy_bed"
+  }
+}

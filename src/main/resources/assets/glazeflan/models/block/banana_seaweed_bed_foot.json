@@ -1,6 +1,0 @@
-{
-  "parent": "glazeflan:block/candy_bed_foot_base",
-  "textures": {
-    "bed": "glazeflan:block/candy_beds/banana_seaweed_bed"
-  }
-}

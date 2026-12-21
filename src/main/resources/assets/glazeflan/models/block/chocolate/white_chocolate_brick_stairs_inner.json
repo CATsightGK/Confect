@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "glazeflan:block/chocolate_brick_white",
-    "top": "glazeflan:block/chocolate_brick_white",
-    "side": "glazeflan:block/chocolate_brick_white"
-  }
-}

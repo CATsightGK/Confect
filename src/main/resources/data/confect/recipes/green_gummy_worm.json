@@ -1,0 +1,17 @@
+{
+  "key": {
+    "#": {
+      "item": "confect:green_gummy"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "  #",
+    " # ",
+    "#  "
+  ],
+  "result": {
+    "item": "confect:green_gummy_worm"
+  },
+  "type": "minecraft:crafting_shaped"
+}

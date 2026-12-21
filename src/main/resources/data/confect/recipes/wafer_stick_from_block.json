@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "confect:wafer_stick_block"
+    }
+  ],
+  "category": "misc",
+  "result": {
+    "count": 4,
+    "item": "confect:wafer_stick"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "confect:jelly_dungeon",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "confect:confect_dungeon",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "confect:jaw_breaker_block",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

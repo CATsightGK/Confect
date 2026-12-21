@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "confect:liquid_chocolate",
+    "confect:flowing_liquid_chocolate",
+    "confect:liquid_candy",
+    "confect:flowing_liquid_candy"
+  ]
+}

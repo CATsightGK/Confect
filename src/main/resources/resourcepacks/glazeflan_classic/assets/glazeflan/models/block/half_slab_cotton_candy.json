@@ -1,8 +1,0 @@
-{
-    "parent": "minecraft:block/slab",
-    "textures": {
-        "bottom": "glazeflan:block/cotton_candy_leaves",
-        "top": "glazeflan:block/cotton_candy_leaves",
-        "side": "glazeflan:block/cotton_candy_leaves"
-    }
-}

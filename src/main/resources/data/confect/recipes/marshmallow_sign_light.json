@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "confect_sign",
+  "key": {
+    "#": {
+      "item": "confect:marshmallow_planks_light"
+    },
+    "X": {
+      "item": "confect:marshmallow_stick"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "result": {
+    "count": 3,
+    "item": "confect:marshmallow_sign_light"
+  },
+  "show_notification": true
+}

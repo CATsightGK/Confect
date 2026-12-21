@@ -1,0 +1,6 @@
+{
+  "parent": "confect:item/candy_cane",
+  "textures": {
+    "layer0": "confect:item/candy_cane_white_green"
+  }
+}

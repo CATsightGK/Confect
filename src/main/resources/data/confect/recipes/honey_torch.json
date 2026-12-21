@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "S"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:honey_shard"
+    },
+    "S": {
+      "item": "confect:marshmallow_stick"
+    }
+  },
+  "result": {
+    "item": "confect:honey_torch",
+    "count": 4
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "confect:white_hard_candy",
+    "confect:red_hard_candy",
+    "confect:green_hard_candy",
+    "confect:yellow_hard_candy",
+    "confect:orange_hard_candy",
+    "confect:light_blue_hard_candy",
+    "confect:pink_hard_candy",
+    "confect:purple_hard_candy",
+    "confect:white_red_hard_candy",
+    "confect:white_green_hard_candy",
+    "confect:white_yellow_hard_candy",
+    "confect:white_orange_hard_candy",
+    "confect:white_light_blue_hard_candy",
+    "confect:white_pink_hard_candy",
+    "confect:white_purple_hard_candy",
+    "confect:red_green_hard_candy"
+  ]
+}

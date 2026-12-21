@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:wiki"
+    },
+    "title": {
+      "translate": "advancements.confect.wiki_obtained.title"
+    },
+    "description": {
+      "translate": "advancements.confect.wiki_obtained.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "confect:root",
+  "criteria": {
+    "wiki": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:wiki"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

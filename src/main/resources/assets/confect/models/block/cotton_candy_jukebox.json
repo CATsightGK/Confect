@@ -1,0 +1,12 @@
+{
+    "textures":  {
+                     "north":  "confect:block/jukebox_side",
+                     "south":  "confect:block/jukebox_side",
+                     "up":  "confect:block/jukebox_top_empty",
+                     "west":  "confect:block/jukebox_side",
+                     "particle":  "confect:block/jukebox_side",
+                     "east":  "confect:block/jukebox_side",
+                     "down":  "confect:block/jukebox_side"
+                 },
+    "parent":  "minecraft:block/cube"
+}

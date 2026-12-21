@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#%#",
+    "%$%",
+    "#%#"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:red_trampojelly"
+    },
+    "%": {
+      "item": "confect:candied_cherry"
+    },
+    "$": {
+      "item": "confect:sugar_factory"
+    }
+  },
+  "result": {
+    "item": "confect:advanced_sugar_factory"
+  }
+}

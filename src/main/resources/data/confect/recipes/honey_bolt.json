@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  $",
+    " $ ",
+    "#  "
+  ],
+  "key": {
+    "#": {
+      "item": "confect:candy_cane"
+    },
+    "$": {
+      "item": "confect:honey_shard"
+    }
+  },
+  "result": {
+    "item": "confect:honey_bolt",
+    "count": 4
+  }
+}

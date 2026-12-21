@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:marshmallow_stick"
+    }
+  },
+  "result": {
+    "item": "confect:marshmallow_ladder",
+    "count": 3
+  }
+}

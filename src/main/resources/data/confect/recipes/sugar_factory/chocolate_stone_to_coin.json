@@ -1,0 +1,13 @@
+{
+  "type": "confect:sugar_factory",
+  "ingredient": {
+    "item": "confect:chocolate_stone"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "confect:chocolate_coin",
+    "count": 1
+  },
+  "processing_time": 240,
+  "factory": "both"
+}

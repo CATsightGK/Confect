@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:pudding"
+    },
+    "title": {
+      "translate": "advancements.confect.eat_block.title"
+    },
+    "description": {
+      "translate": "advancements.confect.eat_block.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "confect:craft_fork",
+  "criteria": {
+    "eat_block": {
+      "trigger": "confect:eat_block"
+    }
+  }
+}

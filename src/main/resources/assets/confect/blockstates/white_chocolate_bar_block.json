@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "confect:block/chocolate/white_chocolate_bar_block",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "confect:block/chocolate/white_chocolate_bar_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "confect:block/chocolate/white_chocolate_bar_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "confect:block/chocolate/white_chocolate_bar_block",
+      "y": 270
+    }
+  }
+}

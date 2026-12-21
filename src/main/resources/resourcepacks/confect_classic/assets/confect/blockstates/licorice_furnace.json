@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "confect:block/licorice_furnace" },
+    "facing=east": { "model": "confect:block/licorice_furnace", "y": 90 },
+    "facing=south": { "model": "confect:block/licorice_furnace", "y": 180 },
+    "facing=west": { "model": "confect:block/licorice_furnace", "y": 270 }
+  }
+}

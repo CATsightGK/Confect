@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#P#",
+    "#P#"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:marshmallow_stick"
+    },
+    "P": {
+      "item": "confect:marshmallow_planks_light"
+    }
+  },
+  "result": {
+    "item": "confect:marshmallow_fence_gate_light"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#$#"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:flour"
+    },
+    "$": {
+      "item": "minecraft:cocoa_beans"
+    }
+  },
+  "result": {
+    "item": "minecraft:cookie",
+    "count": 2
+  }
+}

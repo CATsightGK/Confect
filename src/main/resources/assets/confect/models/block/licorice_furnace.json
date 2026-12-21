@@ -1,0 +1,8 @@
+{
+    "parent": "block/orientable",
+    "textures": {
+        "top": "confect:block/licorice_block",
+        "front": "confect:block/licorice_furnace_front_off",
+        "side": "confect:block/licorice_furnace_side"
+    }
+}

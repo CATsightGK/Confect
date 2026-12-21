@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "confect:block/marshmallow_log_top.2",
+    "side": "confect:block/marshmallow_log_side.2"
+  }
+}

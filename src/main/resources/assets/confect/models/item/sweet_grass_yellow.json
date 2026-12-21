@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "confect:block/sweet_grass.2"
+                 },
+    "parent":  "minecraft:item/generated"
+}

@@ -1,7 +1,0 @@
-{
-    "parent": "block/cube_column",
-    "textures": {
-        "end": "glazeflan:block/candy_cane_top",
-        "side": "glazeflan:block/candy_cane_side"
-    }
-}

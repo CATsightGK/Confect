@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=bottom": { "model": "confect:block/sugar_brick_slab" },
+    "type=double": { "model": "confect:block/sugar_brick" },
+    "type=top": { "model": "confect:block/sugar_brick_slab_top" }
+  }
+}

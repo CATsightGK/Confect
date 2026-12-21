@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "confect:jelly_ore"
+  },
+  "result": "confect:trampojelly",
+  "experience": 1.0,
+  "cookingtime": 200
+}

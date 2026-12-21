@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:banana_ice_cream"
+    }
+  },
+  "result": {
+    "item": "confect:banana_ice_cream_stairs",
+    "count": 6
+  }
+}

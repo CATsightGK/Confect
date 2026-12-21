@@ -1,6 +1,0 @@
-{
-    "parent": "block/cross",
-    "textures": {
-        "cross": "glazeflan:block/acid_mint_flower"
-    }
-}

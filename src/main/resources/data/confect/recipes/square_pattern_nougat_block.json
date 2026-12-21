@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NNN",
+    "N N",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "confect:nougat_block"
+    }
+  },
+  "result": {
+    "item": "confect:square_pattern_nougat_block",
+    "count": 8
+  },
+  "show_notification": true
+}

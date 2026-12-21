@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "confect:sugar_forest",
+    "confect:cotton_candy_plains"
+  ],
+  "features": "confect:marshmallow_waterlilies_dense",
+  "step": "vegetal_decoration"
+}

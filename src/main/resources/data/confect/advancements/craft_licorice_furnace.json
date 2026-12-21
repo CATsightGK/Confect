@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:licorice_furnace"
+    },
+    "title": {
+      "translate": "advancements.confect.licorice_furnace.title"
+    },
+    "description": {
+      "translate": "advancements.confect.licorice_furnace.desc"
+    }
+  },
+  "parent": "confect:licorice",
+  "criteria": {
+    "licorice_furnace": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:licorice_furnace"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "confect:licorice_furnace"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "licorice_furnace",
+      "recipe"
+    ]
+  ]
+}

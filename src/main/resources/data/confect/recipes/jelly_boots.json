@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    "$ $"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:pure_rock_candy"
+    },
+    "$": {
+      "item": "confect:jelly_shock_absorber"
+    }
+  },
+  "result": {
+    "item": "confect:jelly_boots"
+  }
+}

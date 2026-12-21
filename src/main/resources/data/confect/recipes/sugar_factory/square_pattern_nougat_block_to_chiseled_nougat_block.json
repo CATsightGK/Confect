@@ -1,0 +1,13 @@
+{
+  "type": "confect:sugar_factory",
+  "ingredient": {
+    "item": "confect:square_pattern_nougat_block"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "confect:chiseled_nougat_block",
+    "count": 1
+  },
+  "processing_time": 240,
+  "factory": "both"
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "confect:block/candy_lily",
+    "textures": {
+        "texture": "confect:block/marshmallow_flower"
+    }
+}

@@ -1,9 +1,0 @@
-{
-  "parent": "glazeflan:block/wafer_stick_block",
-  "textures": {
-    "0": "glazeflan:block/matcha_wafer_cone_side",
-    "1": "glazeflan:block/matcha_wafer_cone_top",
-    "2": "glazeflan:block/matcha_wafer_cone_inside",
-    "particle": "glazeflan:block/matcha_wafer_cone_side"
-  }
-}

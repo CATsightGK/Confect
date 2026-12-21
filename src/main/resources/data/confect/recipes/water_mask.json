@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#$#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "confect:pure_rock_candy"
+    },
+    "$": {
+      "item": "confect:cranberry_scale"
+    }
+  },
+  "result": {
+    "item": "confect:water_mask"
+  }
+}

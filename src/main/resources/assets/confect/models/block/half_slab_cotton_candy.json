@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/slab",
+    "textures": {
+        "bottom": "confect:block/cotton_candy_block",
+        "top": "confect:block/cotton_candy_block",
+        "side": "confect:block/cotton_candy_block"
+    }
+}

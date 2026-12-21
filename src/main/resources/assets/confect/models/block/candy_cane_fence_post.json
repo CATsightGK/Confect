@@ -1,0 +1,8 @@
+{
+    "parent": "confect:block/fence_post",
+    "textures": {
+		"top": "confect:block/candy_cane_top",
+		"bottom": "confect:block/candy_cane_top",
+        "texture": "confect:block/candy_cane_side"
+    }
+}

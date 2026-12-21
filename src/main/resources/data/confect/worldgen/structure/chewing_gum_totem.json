@@ -1,0 +1,8 @@
+{
+  "type": "confect:feature_locator",
+  "biomes": "#confect:candy_world",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "feature": "confect:chewing_gum_totem"
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#confect:chocolate_eggs/milk",
+    "#confect:chocolate_eggs/white",
+    "#confect:chocolate_eggs/dark"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LL",
+    "LS",
+    " S"
+  ],
+  "key": {
+    "L": {
+      "item": "confect:licorice"
+    },
+    "S": {
+      "item": "confect:marshmallow_stick"
+    }
+  },
+  "result": {
+    "item": "confect:licorice_axe"
+  }
+}

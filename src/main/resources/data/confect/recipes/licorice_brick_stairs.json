@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:licorice"
+    }
+  },
+  "result": {
+    "item": "confect:licorice_brick_stairs",
+    "count": 6
+  }
+}

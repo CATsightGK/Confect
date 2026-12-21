@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "all":  "glazeflan:block/cream_leaves"
-                 },
-    "parent":  "minecraft:block/cube_all"
-}

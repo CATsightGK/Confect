@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 1,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "confect:sweetscape_ore_replaceables"
+        },
+        "state": {
+          "Name": "confect:teleporter_ore"
+        }
+      }
+    ]
+  }
+}

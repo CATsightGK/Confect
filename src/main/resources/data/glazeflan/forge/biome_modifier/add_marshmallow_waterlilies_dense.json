@@ -1,9 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": [
-    "glazeflan:sugar_forest",
-    "glazeflan:cotton_candy_plains"
-  ],
-  "features": "glazeflan:marshmallow_waterlilies_dense",
-  "step": "vegetal_decoration"
-}

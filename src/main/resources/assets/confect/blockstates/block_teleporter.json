@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "dungeon=jelly,role=entry": { "model": "confect:block/block_teleporter_0" },
+        "dungeon=jelly,role=return": { "model": "confect:block/block_teleporter_0" },
+        "dungeon=jelly,role=end": { "model": "confect:block/block_teleporter_0" },
+        "dungeon=suguard,role=entry": { "model": "confect:block/block_teleporter_1" },
+        "dungeon=suguard,role=return": { "model": "confect:block/block_teleporter_1" },
+        "dungeon=suguard,role=end": { "model": "confect:block/block_teleporter_1" }
+    }
+}

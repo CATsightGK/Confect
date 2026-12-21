@@ -1,6 +1,0 @@
-{
-    "parent": "glazeflan:block/fence_nsew",
-    "textures": {
-        "texture": "glazeflan:block/marshmallow_planks.0"
-    }
-}

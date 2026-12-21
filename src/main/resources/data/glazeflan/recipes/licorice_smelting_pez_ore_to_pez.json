@@ -1,8 +1,0 @@
-{
-  "type": "glazeflan:licorice_smelting",
-  "category": "misc",
-  "ingredient": { "item": "glazeflan:pez_ore" },
-  "result": { "item": "glazeflan:pez" },
-  "experience": 1.0,
-  "cookingtime": 200
-}

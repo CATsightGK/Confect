@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "particle": "confect:block/liquid_chocolate_still",
+    "all": "confect:block/liquid_chocolate_still"
+  }
+}

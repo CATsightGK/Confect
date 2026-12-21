@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "confect:sugar_plains",
+    "confect:hard_candy_plains",
+    "confect:sugar_mountains",
+    "confect:sugar_forest",
+    "confect:sugar_enchanted_forest",
+    "confect:sugar_cold_forest"
+  ]
+}

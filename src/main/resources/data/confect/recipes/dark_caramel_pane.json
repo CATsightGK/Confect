@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:dark_caramel_glass"
+    }
+  },
+  "result": {
+    "item": "confect:dark_caramel_pane",
+    "count": 16
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "facing=up": { "model": "confect:block/cherry_block" },
+        "facing=down": { "model": "confect:block/cherry_block_down" },
+        "facing=north": { "model": "confect:block/cherry_block_north" },
+        "facing=south": { "model": "confect:block/cherry_block_south" },
+        "facing=west": { "model": "confect:block/cherry_block_west" },
+        "facing=east": { "model": "confect:block/cherry_block_east" }
+    }
+}

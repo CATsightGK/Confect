@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "confect:gummy"
+    }
+  ],
+  "result": {
+    "item": "confect:gummy_ball"
+  }
+}

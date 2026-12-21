@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": [
+      { "model": "confect:block/chocolate/candy_grass_block" },
+      { "model": "confect:block/chocolate/candy_grass_block_mirrored" },
+      { "model": "confect:block/chocolate/candy_grass_block", "y": 180 },
+      { "model": "confect:block/chocolate/candy_grass_block_mirrored", "y": 180 }
+    ]
+  }
+}

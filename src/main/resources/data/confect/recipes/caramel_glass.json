@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "confect:caramel_block"
+    }
+  },
+  "result": {
+    "item": "confect:caramel_glass",
+    "count": 8
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/leaves",
+  "textures": {
+    "all": "confect:block/gummy_block_solid"
+  }
+}
+

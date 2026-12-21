@@ -1,1 +1,0 @@
-{"type":"minecraft:crafting_shaped","category":"misc","group":"candycraft_sign","key":{"#":{"item":"glazeflan:white_chocolate_block"},"X":{"item":"glazeflan:wafer_stick"}},"pattern":["###","###"," X "],"result":{"count":3,"item":"glazeflan:white_chocolate_sign"},"show_notification":true}

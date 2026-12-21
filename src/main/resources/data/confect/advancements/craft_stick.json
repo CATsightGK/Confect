@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stick"
+    },
+    "title": {
+      "translate": "advancements.confect.stick.title"
+    },
+    "description": {
+      "translate": "advancements.confect.stick.desc"
+    }
+  },
+  "parent": "confect:candy_world",
+  "criteria": {
+    "stick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:stick"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "confect:stick"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "stick",
+      "recipe"
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "confect:licorice_smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "confect:gummy"
+  },
+  "result": {
+    "item": "confect:hot_gummy"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

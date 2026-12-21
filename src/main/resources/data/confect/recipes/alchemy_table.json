@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#%#",
+    "%$%",
+    "#%#"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:pez"
+    },
+    "%": {
+      "tag": "confect:marshmallow_planks"
+    },
+    "$": {
+      "item": "confect:sugar_factory"
+    }
+  },
+  "result": {
+    "item": "confect:alchemy_table"
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "parent": "block/farmland",
+    "textures": {
+        "particle": "confect:block/flour",
+        "dirt": "confect:block/flour",
+        "top": "confect:block/soil_top"
+    }
+}

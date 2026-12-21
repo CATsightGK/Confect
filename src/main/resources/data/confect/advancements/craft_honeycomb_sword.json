@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:honey_sword"
+    },
+    "title": {
+      "translate": "advancements.confect.honeycomb_sword.title"
+    },
+    "description": {
+      "translate": "advancements.confect.honeycomb_sword.desc"
+    }
+  },
+  "parent": "confect:honeycomb",
+  "criteria": {
+    "honey_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:honey_sword"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "confect:honey_sword"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "honey_sword",
+      "recipe"
+    ]
+  ]
+}

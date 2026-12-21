@@ -1,8 +1,0 @@
-{
-  "render_type": "minecraft:translucent",
-  "parent": "minecraft:block/template_glass_pane_side_alt",
-  "textures": {
-    "pane": "glazeflan:block/honey_pane_0",
-    "edge": "glazeflan:block/honey_pane_edge"
-  }
-}

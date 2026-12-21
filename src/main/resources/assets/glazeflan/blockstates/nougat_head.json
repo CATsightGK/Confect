@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "facing=north": { "model": "glazeflan:block/nougat_head" },
-    "facing=east": { "model": "glazeflan:block/nougat_head", "y": 90 },
-    "facing=south": { "model": "glazeflan:block/nougat_head", "y": 180 },
-    "facing=west": { "model": "glazeflan:block/nougat_head", "y": 270 }
-  }
-}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures":
+  {
+    "cross": "confect:block/dark_chocolate_mushroom1"
+  }
+}
+

@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "": [
+            { "model": "confect:block/pudding_normal" },
+            { "model": "confect:block/pudding_normal", "y": 90 },
+            { "model": "confect:block/pudding_normal", "y": 180 },
+            { "model": "confect:block/pudding_normal", "y": 270 }
+        ]
+    }
+}

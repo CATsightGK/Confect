@@ -1,0 +1,8 @@
+{
+  "type": "confect:feature_locator",
+  "biomes": "#confect:candy_house_biomes",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "feature": "confect:suguard_outpost"
+}

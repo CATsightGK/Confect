@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "confect:block/caramel_lamp"
+    },
+    "hanging=true": {
+      "model": "confect:block/caramel_lamp_hanging"
+    }
+  }
+}

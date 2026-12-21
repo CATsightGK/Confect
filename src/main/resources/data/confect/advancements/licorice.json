@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:licorice_ore"
+    },
+    "title": {
+      "translate": "advancements.confect.licorice.title"
+    },
+    "description": {
+      "translate": "advancements.confect.licorice.desc"
+    }
+  },
+  "parent": "confect:candy_world",
+  "criteria": {
+    "licorice": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:licorice"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

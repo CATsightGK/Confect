@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#confect:candy_world",
+  "features": "confect:chewing_gum_totem",
+  "step": "surface_structures"
+}

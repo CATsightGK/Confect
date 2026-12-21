@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "type=bottom,waterlogged=false": {
+      "model": "confect:block/ice_cream_slab"
+    },
+    "type=bottom,waterlogged=true": {
+      "model": "confect:block/ice_cream_slab"
+    },
+    "type=top,waterlogged=false": {
+      "model": "confect:block/ice_cream_slab_top"
+    },
+    "type=top,waterlogged=true": {
+      "model": "confect:block/ice_cream_slab_top"
+    },
+    "type=double,waterlogged=false": {
+      "model": "confect:block/ice_cream_slab_double"
+    },
+    "type=double,waterlogged=true": {
+      "model": "confect:block/ice_cream_slab_double"
+    }
+  }
+}

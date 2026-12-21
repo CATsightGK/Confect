@@ -1,7 +1,0 @@
-{
-  "parent": "glazeflan:item/candy_bed_3d_base",
-  "textures": {
-    "bed": "glazeflan:block/candy_beds/banana_seaweed_bed",
-    "particle": "glazeflan:block/marshmallow_planks.0"
-  }
-}

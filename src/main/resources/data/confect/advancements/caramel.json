@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:caramel_bucket"
+    },
+    "title": {
+      "translate": "advancements.confect.caramel.title"
+    },
+    "description": {
+      "translate": "advancements.confect.caramel.desc"
+    }
+  },
+  "parent": "confect:candy_world",
+  "criteria": {
+    "caramel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:caramel_bucket"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

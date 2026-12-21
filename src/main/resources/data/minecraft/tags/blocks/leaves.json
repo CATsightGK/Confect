@@ -1,13 +1,13 @@
 {
   "replace": false,
   "values": [
-    "glazeflan:candy_leaves",
-    "glazeflan:candy_leaves_dark",
-    "glazeflan:candy_leaves_light",
-    "glazeflan:candy_leaves_cherry",
-    "glazeflan:candy_leaves_enchant",
-    "glazeflan:cream_leaves",
-    "glazeflan:pink_cream_leaves",
-    "glazeflan:matcha_cream_leaves"
+    "confect:candy_leaves",
+    "confect:candy_leaves_dark",
+    "confect:candy_leaves_light",
+    "confect:candy_leaves_cherry",
+    "confect:candy_leaves_enchant",
+    "confect:cream_leaves",
+    "confect:pink_cream_leaves",
+    "confect:matcha_cream_leaves"
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "confect:block/chocolate_stone",
+    "top": "confect:block/chocolate_stone",
+    "side": "confect:block/chocolate_stone"
+  }
+}

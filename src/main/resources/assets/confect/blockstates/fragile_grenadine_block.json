@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "age=0": { "model": "confect:block/fragile_grenadine_block" },
+    "age=1": { "model": "confect:block/fragile_grenadine_block" },
+    "age=2": { "model": "confect:block/fragile_grenadine_block" },
+    "age=3": { "model": "confect:block/fragile_grenadine_block" }
+  }
+}

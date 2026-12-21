@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "confect:block/raspberry_jelly_food"
+    },
+    "facing=east": {
+      "model": "confect:block/raspberry_jelly_food",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "confect:block/raspberry_jelly_food",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "confect:block/raspberry_jelly_food",
+      "y": 270
+    }
+  }
+}

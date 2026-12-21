@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:sugar_block"
+    },
+    "title": {
+      "translate": "advancements.confect.root.title"
+    },
+    "description": {
+      "translate": "advancements.confect.root.desc"
+    },
+    "background": "confect:textures/block/chocolate_stone.png",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "frame": "task",
+    "hidden": false
+  },
+  "criteria": {
+    "sugar_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:sugar_block"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "confect:sugar_block"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sugar_block",
+      "recipe"
+    ]
+  ]
+}

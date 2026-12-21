@@ -1,0 +1,12 @@
+{
+  "type": "confect:licorice_smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "confect:chocolate_cobblestone"
+  },
+  "result": {
+    "item": "confect:chocolate_stone"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

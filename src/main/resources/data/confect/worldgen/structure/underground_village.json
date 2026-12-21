@@ -1,0 +1,8 @@
+{
+  "type": "confect:feature_locator",
+  "biomes": "#confect:candy_world",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "feature": "confect:underground_village"
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "confect:block/nougat_head" },
+    "facing=east": { "model": "confect:block/nougat_head", "y": 90 },
+    "facing=south": { "model": "confect:block/nougat_head", "y": 180 },
+    "facing=west": { "model": "confect:block/nougat_head", "y": 270 }
+  }
+}

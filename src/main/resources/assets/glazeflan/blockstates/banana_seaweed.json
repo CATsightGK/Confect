@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "metadata=0": { "model": "glazeflan:block/banana_seaweed" },
-    "metadata=1": { "model": "glazeflan:block/banana_seaweed" },
-    "metadata=2": { "model": "glazeflan:block/banana_seaweed" },
-    "metadata=3": { "model": "glazeflan:block/banana_seaweed" }
-  }
-}

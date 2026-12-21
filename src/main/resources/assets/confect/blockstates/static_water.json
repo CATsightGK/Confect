@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "confect:block/static_water"
+    }
+  }
+}

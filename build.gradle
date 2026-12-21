@@ -23,7 +23,7 @@ def buildCompleted = false
 def versionChannel = null
 def versionLock = null
 if (bumpsVersion) {
-    def lockFile = layout.projectDirectory.file('.gradle/glazeflan-version.lock').asFile.toPath()
+    def lockFile = layout.projectDirectory.file('.gradle/confect-version.lock').asFile.toPath()
     Files.createDirectories(lockFile.parent)
     versionChannel = FileChannel.open(lockFile, StandardOpenOption.CREATE, StandardOpenOption.WRITE)
     versionLock = versionChannel.lock()
@@ -40,7 +40,7 @@ gradle.buildFinished { result ->
         if (result.failure == null && !gradle.startParameter.dryRun && packagesMod) {
             def archive = modJar.get().archiveFile.get().asFile.toPath()
             def exported = desktop.resolve(archive.fileName)
-            def pendingJar = Files.createTempFile(desktop, 'ProjectC-GlazeFlan-', '.tmp')
+            def pendingJar = Files.createTempFile(desktop, 'Confect-', '.tmp')
             try {
                 Files.copy(archive, pendingJar, StandardCopyOption.REPLACE_EXISTING)
                 Files.move(pendingJar, exported, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
@@ -50,7 +50,7 @@ gradle.buildFinished { result ->
             logger.lifecycle("Exported $exported")
         }
         if (buildCompleted && result.failure == null) {
-            def pendingVersion = Files.createTempFile(versionFile.parent, 'candycraft-version-', '.tmp')
+            def pendingVersion = Files.createTempFile(versionFile.parent, 'confect-version-', '.tmp')
             try {
                 Files.writeString(pendingVersion, project.version.toString() + System.lineSeparator())
                 Files.move(pendingVersion, versionFile,
@@ -69,10 +69,10 @@ gradle.buildFinished { result ->
 
 def lastVersion = new BigDecimal(Files.readString(versionFile).trim())
 version = (bumpsVersion ? lastVersion.add(versionStep) : lastVersion).stripTrailingZeros().toPlainString()
-group = 'com.valentin4311.glazeflan'
+group = 'com.valentin4311.confect'
 
 base {
-    archivesName = 'ProjectC-GlazeFlan'
+    archivesName = 'Confect'
 }
 
 java {

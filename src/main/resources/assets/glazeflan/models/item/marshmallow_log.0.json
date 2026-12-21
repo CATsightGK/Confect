@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "glazeflan:block/marshmallow_log_top.0",
-    "side": "glazeflan:block/marshmallow_log_side.0"
-  }
-}

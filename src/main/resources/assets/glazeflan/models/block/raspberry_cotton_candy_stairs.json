@@ -1,8 +1,0 @@
-﻿{
-    "parent": "block/stairs",
-    "textures": {
-        "bottom": "glazeflan:block/raspberry_cotton_candy_block",
-        "top": "glazeflan:block/raspberry_cotton_candy_block",
-        "side": "glazeflan:block/raspberry_cotton_candy_block"
-    }
-}

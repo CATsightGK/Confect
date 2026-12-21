@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "confect:block/ice_cream.1"
+                 },
+    "parent":  "minecraft:block/cube_all"
+}

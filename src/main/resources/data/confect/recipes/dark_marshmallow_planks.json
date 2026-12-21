@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "confect:marshmallow_log_dark"
+    }
+  ],
+  "result": {
+    "item": "confect:marshmallow_planks_dark",
+    "count": 4
+  }
+}

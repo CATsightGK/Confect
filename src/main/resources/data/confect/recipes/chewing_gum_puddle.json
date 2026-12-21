@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:chewing_gum"
+    }
+  },
+  "result": {
+    "item": "confect:chewing_gum_puddle"
+  }
+}

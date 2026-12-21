@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "on_tray=false": {
+      "model": "confect:block/gelato_scoop_matcha"
+    },
+    "on_tray=true": {
+      "model": "confect:block/gelato_scoop_matcha_on_tray"
+    }
+  }
+}

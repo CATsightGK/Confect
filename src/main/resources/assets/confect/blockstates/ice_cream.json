@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "type=0": { "model": "confect:block/ice_cream.0" },
+		"type=1": { "model": "confect:block/ice_cream.1" },
+		"type=2": { "model": "confect:block/ice_cream.2" },
+		"type=3": { "model": "confect:block/ice_cream.3" }
+    }
+}

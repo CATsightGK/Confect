@@ -1,1 +1,0 @@
-{"type":"minecraft:crafting_shaped","category":"misc","group":"candycraft_sign","key":{"#":{"item":"glazeflan:marshmallow_planks_dark"},"X":{"item":"glazeflan:marshmallow_stick"}},"pattern":["###","###"," X "],"result":{"count":3,"item":"glazeflan:marshmallow_sign_dark"},"show_notification":true}

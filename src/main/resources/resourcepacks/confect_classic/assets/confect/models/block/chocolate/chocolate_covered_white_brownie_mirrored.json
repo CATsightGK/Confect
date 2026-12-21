@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube_mirrored",
+  "textures": {
+    "particle": "confect:block/candy_soil_white",
+    "up": "confect:block/chocolate_block_milk",
+    "down": "confect:block/candy_soil_white",
+    "north": "confect:block/candy_grass_white_side",
+    "east": "confect:block/candy_grass_white_side",
+    "south": "confect:block/candy_grass_white_side",
+    "west": "confect:block/candy_grass_white_side"
+  }
+}
+

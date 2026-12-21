@@ -1,0 +1,22 @@
+{
+    "variants":  {
+                     "type=bottom,waterlogged=false":  {
+                                                           "model": "confect:block/half_slab_licorice"
+                                                       },
+                     "type=top,waterlogged=false":  {
+                                                        "model": "confect:block/upper_slab_licorice"
+                                                    },
+                     "type=double,waterlogged=false":  {
+                                                           "model": "confect:block/licorice_brick"
+                                                       },
+                     "type=bottom,waterlogged=true":  {
+                                                          "model": "confect:block/half_slab_licorice"
+                                                      },
+                     "type=top,waterlogged=true":  {
+                                                       "model": "confect:block/upper_slab_licorice"
+                                                   },
+                     "type=double,waterlogged=true":  {
+                                                          "model": "confect:block/licorice_brick"
+                                                      }
+                 }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "confect:crystallized_sugar"
+    }
+  ],
+  "result": {
+    "item": "confect:rock_candy",
+    "count": 4
+  }
+}

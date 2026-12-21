@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "confect:crystallized_sugar_cookie_ore",
+    "confect:cookie_ore",
+    "confect:teleporter_ore"
+  ]
+}

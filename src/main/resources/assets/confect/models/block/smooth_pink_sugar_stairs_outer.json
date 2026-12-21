@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "confect:block/smooth_pink_sugar",
+    "side": "confect:block/smooth_pink_sugar",
+    "top": "confect:block/smooth_pink_sugar"
+  }
+}

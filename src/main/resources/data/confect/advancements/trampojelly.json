@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:trampojelly"
+    },
+    "title": {
+      "translate": "advancements.confect.trampojelly.title"
+    },
+    "description": {
+      "translate": "advancements.confect.trampojelly.desc"
+    }
+  },
+  "parent": "confect:craft_licorice_furnace",
+  "criteria": {
+    "trampojelly": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:trampojelly"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

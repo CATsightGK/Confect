@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stone",
+    "confect:chocolate_stone",
+    "confect:crystallized_sugar"
+  ]
+}

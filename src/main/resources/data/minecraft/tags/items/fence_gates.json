@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "glazeflan:marshmallow_fence_gate",
-    "glazeflan:marshmallow_fence_gate_dark",
-    "glazeflan:marshmallow_fence_gate_light"
+    "confect:marshmallow_fence_gate",
+    "confect:marshmallow_fence_gate_dark",
+    "confect:marshmallow_fence_gate_light"
   ]
 }

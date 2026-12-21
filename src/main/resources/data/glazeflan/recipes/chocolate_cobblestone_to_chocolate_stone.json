@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "category": "blocks",
-  "ingredient": { "item": "glazeflan:chocolate_cobblestone" },
-  "result": "glazeflan:chocolate_stone",
-  "experience": 0.7,
-  "cookingtime": 200
-}

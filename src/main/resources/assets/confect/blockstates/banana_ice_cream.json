@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                               "model":  "confect:block/banana_ice_cream"
+                           }
+                 }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "confect:honeycomb_block"
+    }
+  ],
+  "result": {
+    "item": "confect:honey_shard",
+    "count": 9
+  }
+}

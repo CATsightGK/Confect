@@ -1,0 +1,13 @@
+{
+  "ingredients": [
+    {
+      "item": "confect:yellow_gummy_worm"
+    }
+  ],
+  "category": "misc",
+  "result": {
+    "count": 3,
+    "item": "confect:yellow_gummy"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

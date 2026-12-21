@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "item": "confect:wafer_stick"
+    }
+  },
+  "category": "misc",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "item": "confect:wafer_stick_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

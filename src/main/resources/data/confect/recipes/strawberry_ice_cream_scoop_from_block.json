@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "confect:strawberry_ice_cream"
+    }
+  ],
+  "result": {
+    "item": "confect:strawberry_ice_cream_scoop",
+    "count": 1
+  }
+}

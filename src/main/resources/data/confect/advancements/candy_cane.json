@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:candy_cane"
+    },
+    "title": {
+      "translate": "advancements.confect.candy_cane.title"
+    },
+    "description": {
+      "translate": "advancements.confect.candy_cane.desc"
+    }
+  },
+  "parent": "confect:candy_world",
+  "criteria": {
+    "candy_cane": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:candy_cane"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

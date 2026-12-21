@@ -1,0 +1,7 @@
+{
+  "parent": "confect:item/candy_bed_3d_base",
+  "textures": {
+    "bed": "confect:block/candy_beds/mint_bed",
+    "particle": "confect:block/marshmallow_planks.0"
+  }
+}

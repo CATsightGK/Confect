@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "confect:block/sakura_cream_grass"
+  }
+}

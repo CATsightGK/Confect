@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LL",
+    "LS",
+    " S"
+  ],
+  "key": {
+    "L": {
+      "tag": "confect:marshmallow_planks"
+    },
+    "S": {
+      "item": "confect:marshmallow_stick"
+    }
+  },
+  "result": {
+    "item": "confect:marshmallow_axe"
+  }
+}

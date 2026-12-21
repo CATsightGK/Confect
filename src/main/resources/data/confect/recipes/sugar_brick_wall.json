@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:sugar_brick"
+    }
+  },
+  "result": {
+    "item": "confect:sugar_brick_wall",
+    "count": 6
+  }
+}

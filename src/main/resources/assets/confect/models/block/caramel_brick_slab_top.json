@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "confect:block/caramel_brick",
+                     "top":  "confect:block/caramel_brick",
+                     "side":  "confect:block/caramel_brick"
+                 },
+    "parent":  "minecraft:block/slab_top"
+}

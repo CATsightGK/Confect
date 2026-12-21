@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "confect:block/flour",
+    "top": "confect:block/pudding_top",
+    "side": "confect:block/pudding_side"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "confect_sign",
+  "key": {
+    "#": {
+      "item": "confect:milk_chocolate_block"
+    },
+    "X": {
+      "item": "confect:wafer_stick"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "result": {
+    "count": 3,
+    "item": "confect:milk_chocolate_sign"
+  },
+  "show_notification": true
+}

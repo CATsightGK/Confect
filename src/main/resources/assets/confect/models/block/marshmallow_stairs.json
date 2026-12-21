@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "confect:block/marshmallow_planks.0",
+                     "top":  "confect:block/marshmallow_planks.0",
+                     "side":  "confect:block/marshmallow_planks.0"
+                 },
+    "parent":  "minecraft:block/stairs"
+}

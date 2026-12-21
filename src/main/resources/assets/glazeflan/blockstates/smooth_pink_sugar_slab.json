@@ -1,7 +1,0 @@
-{
-  "variants": {
-    "type=bottom": { "model": "glazeflan:block/smooth_pink_sugar_slab" },
-    "type=double": { "model": "glazeflan:block/smooth_pink_sugar" },
-    "type=top": { "model": "glazeflan:block/smooth_pink_sugar_slab_top" }
-  }
-}

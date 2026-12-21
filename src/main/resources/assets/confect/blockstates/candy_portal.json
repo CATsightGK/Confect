@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "axis=z": { "model": "confect:block/candy_portal_ew" },
+        "axis=x": { "model": "confect:block/candy_portal_ns" }
+    }
+}

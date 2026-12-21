@@ -1,8 +1,0 @@
-{
-    "parent": "block/outer_stairs",
-    "textures": {
-        "bottom": "glazeflan:block/marshmallow_planks.2",
-        "top": "glazeflan:block/marshmallow_planks.2",
-        "side": "glazeflan:block/marshmallow_planks.2"
-    }
-}

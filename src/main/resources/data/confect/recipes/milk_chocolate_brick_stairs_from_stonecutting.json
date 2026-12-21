@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "confect:milk_chocolate_brick"
+  },
+  "result": "confect:milk_chocolate_brick_stairs",
+  "count": 1
+}

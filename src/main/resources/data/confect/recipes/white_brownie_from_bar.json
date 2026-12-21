@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "confect:white_chocolate_bar"
+    },
+    {
+      "tag": "forge:crops/wheat"
+    },
+    {
+      "item": "confect:butter"
+    }
+  ],
+  "category": "misc",
+  "result": {
+    "count": 6,
+    "item": "confect:white_brownie"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

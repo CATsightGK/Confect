@@ -1,0 +1,8 @@
+{
+  "order": 200,
+  "icon": "confect:slot/confect_emblem_curios",
+  "size": 1,
+  "validators": [
+    "curios:tag"
+  ]
+}

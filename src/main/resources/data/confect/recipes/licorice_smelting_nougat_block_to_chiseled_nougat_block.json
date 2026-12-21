@@ -1,0 +1,12 @@
+{
+  "type": "confect:licorice_smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "confect:nougat_block"
+  },
+  "result": {
+    "item": "confect:chiseled_nougat_block"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

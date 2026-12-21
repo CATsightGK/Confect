@@ -1,0 +1,27 @@
+{
+  "type": "confect:candy_world",
+  "generator": {
+    "type": "confect:candy_world",
+    "biome_source": {
+      "type": "confect:candy_world",
+      "biomes": [
+        "confect:sugar_oceans",
+        "confect:sugar_river",
+        "confect:white_chocolate_river",
+        "confect:sugar_plains",
+        "confect:hard_candy_plains",
+        "confect:sugar_forest",
+        "confect:sugar_enchanted_forest",
+        "confect:chocolate_forest",
+        "confect:cotton_candy_plains",
+        "confect:gummy_swamp",
+        "confect:caramel_forest",
+        "confect:sugar_cold_forest",
+        "confect:ice_cream_plains",
+        "confect:ice_cream_sky_mountains",
+        "confect:sugar_mountains",
+        "confect:sugar_hell_mountains"
+      ]
+    }
+  }
+}

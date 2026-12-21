@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "cuts=0": {
+      "model": "confect:block/strawberry_jelly_block"
+    },
+    "cuts=1": {
+      "model": "confect:block/strawberry_jelly_block_cut_1"
+    },
+    "cuts=2": {
+      "model": "confect:block/strawberry_jelly_block_cut_2"
+    },
+    "cuts=3": {
+      "model": "confect:block/strawberry_jelly_block_cut_3"
+    }
+  }
+}

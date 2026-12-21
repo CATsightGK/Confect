@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "confect:block/candy_cane_top",
+        "side": "confect:block/candy_cane_side"
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:honey_glass_diamond"
+    }
+  },
+  "result": {
+    "item": "confect:honey_pane_diamond",
+    "count": 16
+  }
+}

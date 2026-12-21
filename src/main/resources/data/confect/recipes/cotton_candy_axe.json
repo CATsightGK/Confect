@@ -1,0 +1,20 @@
+{
+  "key": {
+    "W": {
+      "item": "confect:wafer_stick"
+    },
+    "B": {
+      "item": "confect:cotton_candy"
+    }
+  },
+  "category": "equipment",
+  "pattern": [
+    "BB ",
+    "BW ",
+    " W "
+  ],
+  "result": {
+    "item": "confect:cotton_candy_axe"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "confect:red_trampojelly"
+  },
+  "result": "confect:jelly_shock_absorber",
+  "experience": 0.7,
+  "cookingtime": 200
+}

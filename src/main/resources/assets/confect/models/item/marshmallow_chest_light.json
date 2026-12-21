@@ -1,0 +1,9 @@
+{
+  "parent": "confect:item/marshmallow_chest",
+  "textures": {
+    "side": "confect:block/chest_side_light",
+    "top": "confect:block/chest_top_light",
+    "lock_side": "confect:block/lock_side_light",
+    "lock_top": "confect:block/lock_top_light"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "confect:dynamite"
+    },
+    {
+      "item": "confect:chewing_gum"
+    }
+  ],
+  "result": {
+    "item": "confect:glue_dynamite"
+  }
+}

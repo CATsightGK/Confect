@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "confect:strawberry_jelly"
+    }
+  ],
+  "result": {
+    "item": "confect:strawberry_jelly_slice"
+  }
+}

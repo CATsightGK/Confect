@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,type=single": { "model": "confect:block/marshmallow_chest_light" },
+    "facing=east,type=single": { "model": "confect:block/marshmallow_chest_light", "y": 90 },
+    "facing=south,type=single": { "model": "confect:block/marshmallow_chest_light", "y": 180 },
+    "facing=west,type=single": { "model": "confect:block/marshmallow_chest_light", "y": 270 },
+    "facing=north,type=left": { "model": "confect:block/marshmallow_chest_light" },
+    "facing=east,type=left": { "model": "confect:block/marshmallow_chest_light", "y": 90 },
+    "facing=south,type=left": { "model": "confect:block/marshmallow_chest_light", "y": 180 },
+    "facing=west,type=left": { "model": "confect:block/marshmallow_chest_light", "y": 270 },
+    "facing=north,type=right": { "model": "confect:block/marshmallow_chest_light" },
+    "facing=east,type=right": { "model": "confect:block/marshmallow_chest_light", "y": 90 },
+    "facing=south,type=right": { "model": "confect:block/marshmallow_chest_light", "y": 180 },
+    "facing=west,type=right": { "model": "confect:block/marshmallow_chest_light", "y": 270 }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "confect:caramel_forest",
+    "confect:chocolate_forest",
+    "confect:cotton_candy_plains",
+    "confect:gummy_swamp",
+    "confect:sugar_cold_forest",
+    "confect:sugar_forest",
+    "confect:sugar_hell_mountains",
+    "confect:sugar_mountains",
+    "confect:sugar_plains",
+    "confect:hard_candy_plains",
+    "confect:sugar_river",
+    "confect:white_chocolate_river"
+  ],
+  "spawners": {
+    "type": "confect:caramel_bee",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

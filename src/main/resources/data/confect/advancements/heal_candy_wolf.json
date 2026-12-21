@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:lollipop"
+    },
+    "title": {
+      "translate": "advancements.confect.heal_candy_wolf.title"
+    },
+    "description": {
+      "translate": "advancements.confect.heal_candy_wolf.desc"
+    }
+  },
+  "parent": "confect:plant_lollipop",
+  "criteria": {
+    "heal_animal": {
+      "trigger": "confect:heal_candy_wolf"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "confect:honey_glass"
+    }
+  },
+  "result": {
+    "item": "confect:honey_pane",
+    "count": 16
+  }
+}

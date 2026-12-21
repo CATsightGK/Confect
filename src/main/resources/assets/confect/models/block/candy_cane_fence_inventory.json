@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/fence_inventory",
+    "textures": {
+		"top": "confect:block/candy_cane_top",
+		"bottom": "confect:block/candy_cane_top",
+        "texture": "confect:block/candy_cane_side"
+    }
+}

@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:lollipop"
+    },
+    "title": {
+      "translate": "advancements.confect.stall_candy_creeper.title"
+    },
+    "description": {
+      "translate": "advancements.confect.stall_candy_creeper.desc"
+    }
+  },
+  "parent": "confect:plant_lollipop",
+  "criteria": {
+    "stall_animal": {
+      "trigger": "confect:stall_candy_creeper"
+    }
+  }
+}

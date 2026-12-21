@@ -1,8 +1,0 @@
-{
-    "parent": "block/orientable",
-    "textures": {
-        "top": "glazeflan:block/licorice_block",
-        "front": "glazeflan:block/licorice_furnace_front_off",
-        "side": "glazeflan:block/licorice_furnace_side"
-    }
-}

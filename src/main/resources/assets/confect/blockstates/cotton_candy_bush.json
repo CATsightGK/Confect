@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "confect:block/sugar/cotton_candy_bush0"
+      },
+      {
+        "model": "confect:block/sugar/cotton_candy_bush1"
+      },
+      {
+        "model": "confect:block/sugar/cotton_candy_bush2"
+      },
+      {
+        "model": "confect:block/sugar/cotton_candy_bush3"
+      },
+      {
+        "model": "confect:block/sugar/cotton_candy_bush4"
+      }
+    ]
+  }
+}

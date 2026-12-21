@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "item": "confect:fork"
+    },
+    "title": {
+      "translate": "advancements.confect.fork.title"
+    },
+    "description": {
+      "translate": "advancements.confect.fork.desc"
+    }
+  },
+  "parent": "confect:candy_world",
+  "criteria": {
+    "fork": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "confect:fork"
+            ]
+          }
+        ]
+      }
+    },
+    "recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "confect:fork"
+      }
+    },
+    "recipe_2": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "confect:fork_2"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fork",
+      "recipe",
+      "recipe_2"
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "confect:block/marshmallow_chest",
+  "textures": {
+    "particle": "confect:block/marshmallow_planks.1",
+    "side": "confect:block/chest_side_dark",
+    "top": "confect:block/chest_top_dark",
+    "lock_side": "confect:block/lock_side_dark",
+    "lock_top": "confect:block/lock_top_dark"
+  }
+}

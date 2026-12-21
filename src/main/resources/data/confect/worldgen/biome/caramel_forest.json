@@ -1,0 +1,111 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "creature_spawn_probability": 0.1,
+  "effects": {
+    "sky_color": 16764032,
+    "fog_color": 16764032,
+    "water_color": 13473279,
+    "water_fog_color": 13473279,
+    "grass_color": 11557928,
+    "foliage_color": 11557928
+  },
+  "spawners": {
+    "creature": [
+      {
+        "type": "confect:candy_wolf",
+        "weight": 50,
+        "minCount": 4,
+        "maxCount": 4
+      },
+      {
+        "type": "confect:candy_pig",
+        "weight": 21,
+        "minCount": 4,
+        "maxCount": 6
+      },
+      {
+        "type": "confect:gummy_bunny",
+        "weight": 21,
+        "minCount": 4,
+        "maxCount": 6
+      },
+      {
+        "type": "confect:cotton_candy_sheep",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "monster": [
+      {
+        "type": "confect:cotton_candy_spider",
+        "weight": 100,
+        "minCount": 4,
+        "maxCount": 4
+      },
+      {
+        "type": "confect:candy_creeper",
+        "weight": 100,
+        "minCount": 8,
+        "maxCount": 15
+      },
+      {
+        "type": "confect:suguard",
+        "weight": 100,
+        "minCount": 4,
+        "maxCount": 4
+      },
+      {
+        "type": "confect:suguard",
+        "weight": 60,
+        "minCount": 4,
+        "maxCount": 4
+      }
+    ],
+    "water_ambient": [
+      {
+        "type": "confect:candy_fish",
+        "weight": 50,
+        "minCount": 4,
+        "maxCount": 4
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "confect:honey_dungeon",
+      "confect:underground_village"
+    ],
+    [
+      "confect:floating_island"
+    ],
+    [],
+    [
+      "confect:ore_honey",
+      "confect:ore_licorice",
+      "confect:ore_jelly",
+      "confect:ore_nougat",
+      "confect:ore_pez",
+      "confect:ore_lapis",
+      "confect:ore_chocolate_copper_slot",
+      "confect:ore_sweetscape_sugar_cookie",
+      "confect:ore_sweetscape_teleporter",
+      "confect:ore_sweetscape_sugar_sand"
+    ],
+    [],
+    [],
+    [
+      "confect:trees_caramel_forest",
+      "confect:candy_grass",
+      "confect:candy_seaweed"
+    ],
+    []
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "confect:licorice_smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "confect:cranberry_fish"
+  },
+  "result": {
+    "item": "confect:cranberry_fish_cooked"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

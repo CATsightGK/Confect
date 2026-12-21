@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/dragon_egg",
-  "textures": {
-    "particle": "glazeflan:block/dragon_egg",
-    "all": "glazeflan:block/dragon_egg"
-  }
-}

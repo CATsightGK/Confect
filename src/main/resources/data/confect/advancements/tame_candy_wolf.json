@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bone"
+    },
+    "title": {
+      "translate": "advancements.confect.tame_candy_wolf.title"
+    },
+    "description": {
+      "translate": "advancements.confect.tame_candy_wolf.desc"
+    }
+  },
+  "parent": "confect:candy_cane",
+  "criteria": {
+    "tamed_animal": {
+      "trigger": "confect:tame_candy_wolf"
+    }
+  }
+}
