@@ -1,6 +1,7 @@
 {
-    "textures":  {
-                     "all":  "confect:block/candy_leaves.0"
-                 },
-    "parent":  "minecraft:block/cube_all"
+  "textures": {
+    "all": "confect:block/candy_leaves.0"
+  },
+  "parent": "minecraft:block/cube_all",
+  "render_type": "minecraft:cutout_mipped"
 }

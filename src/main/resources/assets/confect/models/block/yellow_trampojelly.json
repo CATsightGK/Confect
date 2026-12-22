@@ -1,6 +1,7 @@
 {
-    "textures":  {
-                     "all":  "confect:block/yellow_trampojelly"
-                 },
-    "parent":  "minecraft:block/cube_all"
+  "textures": {
+    "all": "confect:block/yellow_trampojelly"
+  },
+  "parent": "minecraft:block/cube_all",
+  "render_type": "minecraft:translucent"
 }

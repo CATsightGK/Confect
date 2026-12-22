@@ -1,6 +1,7 @@
 {
-    "parent": "block/crop",
-    "textures": {
-        "crop": "confect:block/dragibus_crops.2"
-    }
+  "parent": "block/crop",
+  "textures": {
+    "crop": "confect:block/dragibus_crops.2"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

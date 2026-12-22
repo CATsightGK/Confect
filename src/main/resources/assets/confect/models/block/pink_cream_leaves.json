@@ -2,5 +2,6 @@
   "parent": "minecraft:block/cube_all",
   "textures": {
     "all": "confect:block/pink_cream_leaves"
-  }
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

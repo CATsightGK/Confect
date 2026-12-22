@@ -2,5 +2,6 @@
   "parent": "minecraft:block/template_lantern",
   "textures": {
     "lantern": "confect:block/honey_lantern"
-  }
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

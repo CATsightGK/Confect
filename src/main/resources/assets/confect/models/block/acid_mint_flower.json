@@ -1,6 +1,7 @@
 {
-    "parent": "block/cross",
-    "textures": {
-        "cross": "confect:block/acid_mint_flower"
-    }
+  "parent": "block/cross",
+  "textures": {
+    "cross": "confect:block/acid_mint_flower"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

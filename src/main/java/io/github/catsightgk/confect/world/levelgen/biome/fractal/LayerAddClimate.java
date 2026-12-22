@@ -1,0 +1,30 @@
+package io.github.catsightgk.confect.world.levelgen.biome.fractal;
+
+public class LayerAddClimate extends Layer {
+    public LayerAddClimate(long seed, Layer parent) {
+        super(seed, parent);
+    }
+
+    @Override
+    protected BiomeInfo[] getNewBiomes(int x, int z, int width, int length) {
+        return this.forEach(
+                x,
+                z,
+                width,
+                length,
+                b -> {
+                    if (b.equals(DummyBiome.OCEAN.biomeInfo)) {
+                        return b;
+                    } else {
+                        int id = this.nextInt(6);
+
+                        return DummyBiome.CLIMATE.biomeInfo.withType(
+                                switch (id) {
+                                    case 0 -> 4;
+                                    case 1 -> 3;
+                                    default -> 1;
+                                });
+                    }
+                });
+    }
+}

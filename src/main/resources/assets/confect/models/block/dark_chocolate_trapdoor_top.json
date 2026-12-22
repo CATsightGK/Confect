@@ -1,6 +1,7 @@
 {
-    "textures":  {
-                     "texture":  "confect:block/dark_chocolate_trapdoor"
-                 },
-    "parent":  "minecraft:block/template_orientable_trapdoor_top"
+  "textures": {
+    "texture": "confect:block/dark_chocolate_trapdoor"
+  },
+  "parent": "minecraft:block/template_orientable_trapdoor_top",
+  "render_type": "minecraft:cutout_mipped"
 }

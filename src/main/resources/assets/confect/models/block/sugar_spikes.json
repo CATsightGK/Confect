@@ -1,6 +1,7 @@
 {
-    "parent": "block/cross",
-    "textures": {
-        "cross": "confect:block/sugar_spikes"
-    }
+  "parent": "block/cross",
+  "textures": {
+    "cross": "confect:block/sugar_spikes"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

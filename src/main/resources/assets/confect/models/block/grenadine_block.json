@@ -1,6 +1,7 @@
 {
-    "parent": "block/cube_all",
-    "textures": {
-        "all": "confect:block/grenadine_block"
-    }
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "confect:block/grenadine_block"
+  },
+  "render_type": "minecraft:translucent"
 }

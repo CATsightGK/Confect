@@ -3,5 +3,6 @@
   "textures": {
     "particle": "confect:block/liquid_chocolate_still",
     "all": "confect:block/liquid_chocolate_still"
-  }
+  },
+  "render_type": "minecraft:translucent"
 }

@@ -1,0 +1,48 @@
+package io.github.catsightgk.confect.client.renderer.entity;
+
+import io.github.catsightgk.confect.Confect;
+import io.github.catsightgk.confect.registry.CCEntityTypes;
+import io.github.catsightgk.confect.registry.CCItems;
+import net.minecraft.client.renderer.entity.EntityRendererProvider.Context;
+import net.minecraft.client.renderer.entity.ZombieRenderer;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.monster.Zombie;
+
+public class BasicCandyZombieRenderer extends ZombieRenderer {
+    public BasicCandyZombieRenderer(Context context) {
+        super(context);
+    }
+
+    @Override
+    public ResourceLocation getTextureLocation(Zombie entity) {
+        String texture = "sugarde.png";
+        if (entity.getType() == CCEntityTypes.MAGE_SUGUARD.get()) {
+            texture = "suguardemage.png";
+        } else if (entity.getType() == CCEntityTypes.SUGUARD.get()
+                && entity.getMainHandItem().is(CCItems.DYNAMITE.get())) {
+            texture = "suguardesoldier.png";
+        } else if (entity.getType() == CCEntityTypes.CANDY_WOLF.get()) {
+            texture = "wolfcandy.png";
+        } else if (entity.getType() == CCEntityTypes.GUMMY_BUNNY.get()) {
+            texture = "bunny.png";
+        } else if (entity.getType() == CCEntityTypes.GINGERBREAD_MAN.get()) {
+            texture = "gingerbread0.png";
+        } else if (entity.getType() == CCEntityTypes.CANDY_FISH.get()) {
+            texture = "fish.png";
+        } else if (entity.getType() == CCEntityTypes.PINGOUIN.get()) {
+            texture = "pingouin0.png";
+        } else if (entity.getType() == CCEntityTypes.NESSIE.get()) {
+            texture = "nessie0.png";
+        } else if (entity.getType() == CCEntityTypes.DRAGON.get()) {
+            texture = "dragons.png";
+        } else if (entity.getType() == CCEntityTypes.KING_BEETLE.get()) {
+            texture = "tamedbeetle.png";
+        } else if (entity.getType() == CCEntityTypes.MERMAID.get()) {
+            texture = "mermaid.png";
+        } else if (entity.getType() == CCEntityTypes.BOSS_SUGUARD.get()) {
+            texture = "sugardeboss.png";
+        }
+
+        return ResourceLocation.fromNamespaceAndPath(Confect.MODID, "textures/entity/" + texture);
+    }
+}

@@ -1,0 +1,20 @@
+package io.github.catsightgk.confect.world.levelgen.biome.fractal;
+
+public class LayerAddSnow extends Layer {
+    public LayerAddSnow(long seed, Layer parent) {
+        super(seed, parent);
+    }
+
+    @Override
+    protected BiomeInfo[] getNewBiomes(int x, int z, int width, int length) {
+        return this.forEach(
+                x,
+                z,
+                width,
+                length,
+                b ->
+                        !b.equals(DummyBiome.OCEAN.biomeInfo) && this.nextInt(5) == 0
+                                ? DummyBiome.ICE_PLAINS.biomeInfo
+                                : b);
+    }
+}

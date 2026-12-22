@@ -1,0 +1,19 @@
+package io.github.catsightgk.confect.block.entity;
+
+import io.github.catsightgk.confect.registry.CCBlockEntities;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.level.block.entity.SignBlockEntity;
+import net.minecraft.world.level.block.entity.SignText;
+import net.minecraft.world.level.block.state.BlockState;
+
+public class CandySignBlockEntity extends SignBlockEntity {
+    public CandySignBlockEntity(BlockPos pos, BlockState state) {
+        super(CCBlockEntities.CANDY_SIGN.get(), pos, state);
+    }
+
+    @Override
+    protected SignText createDefaultSignText() {
+        return new SignText().setColor(DyeColor.BLACK);
+    }
+}

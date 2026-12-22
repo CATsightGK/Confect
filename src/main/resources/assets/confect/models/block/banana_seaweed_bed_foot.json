@@ -2,5 +2,6 @@
   "parent": "confect:block/candy_bed_foot_base",
   "textures": {
     "bed": "confect:block/candy_beds/banana_seaweed_bed"
-  }
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

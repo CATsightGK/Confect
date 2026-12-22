@@ -1,6 +1,7 @@
 {
-    "parent": "block/crop",
-    "textures": {
-        "crop": "confect:block/lollipop_stem.0"
-    }
+  "parent": "block/crop",
+  "textures": {
+    "crop": "confect:block/lollipop_stem.0"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

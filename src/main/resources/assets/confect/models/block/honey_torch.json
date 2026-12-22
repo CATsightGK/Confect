@@ -1,6 +1,7 @@
 {
-    "parent": "block/torch",
-    "textures": {
-        "torch": "confect:block/honey_torch"
-    }
+  "parent": "block/torch",
+  "textures": {
+    "torch": "confect:block/honey_torch"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

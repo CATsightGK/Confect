@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="confect"
 version="@modVersion@"
 displayName="Confect"
-displayURL="https://www.curseforge.com/minecraft/mc-mods/confect"
+displayURL="https://github.com/CATsightGK/Confect"
 authors="CATsightGK"
 description='''A standalone candy-dimension mod for Forge 1.20.1 with a unified Confect identity.'''
 logoFile="logo.png"
@@ -14,7 +14,7 @@ logoFile="logo.png"
 [[dependencies.confect]]
 modId="forge"
 mandatory=true
-versionRange="[47,)"
+versionRange="[47.4.20,)"
 ordering="NONE"
 side="BOTH"
 
@@ -29,5 +29,12 @@ side="BOTH"
 modId="jade"
 mandatory=false
 versionRange="[11.0.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.confect]]
+modId="jei"
+mandatory=false
+versionRange="[15.20.0.132,)"
 ordering="AFTER"
 side="BOTH"

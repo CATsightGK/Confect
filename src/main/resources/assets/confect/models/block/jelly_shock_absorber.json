@@ -1,6 +1,7 @@
 {
-    "parent": "block/cube_all",
-    "textures": {
-        "all": "confect:block/jelly_shock_absorber"
-    }
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "confect:block/jelly_shock_absorber"
+  },
+  "render_type": "minecraft:translucent"
 }

@@ -6,6 +6,8 @@ import org.apache.tools.ant.filters.ReplaceTokens
 
 plugins {
     id 'java'
+    id 'com.diffplug.spotless' version '6.25.0'
+    id 'net.minecraftforge.gradle' version '6.0.54'
 }
 
 def versionFile = layout.projectDirectory.file('version.txt').asFile.toPath()
@@ -29,7 +31,8 @@ if (bumpsVersion) {
     versionLock = versionChannel.lock()
 }
 
-def desktop = file('D:/UsersData/10424/Desktop').toPath()
+def desktop = file(providers.gradleProperty('exportDirectory')
+    .getOrElse('D:/UsersData/10424/Desktop')).toPath()
 def modJar = tasks.named('jar', Jar)
 def packagesMod = false
 gradle.taskGraph.whenReady { graph ->
@@ -39,6 +42,7 @@ gradle.buildFinished { result ->
     try {
         if (result.failure == null && !gradle.startParameter.dryRun && packagesMod) {
             def archive = modJar.get().archiveFile.get().asFile.toPath()
+            Files.createDirectories(desktop)
             def exported = desktop.resolve(archive.fileName)
             def pendingJar = Files.createTempFile(desktop, 'Confect-', '.tmp')
             try {
@@ -69,7 +73,7 @@ gradle.buildFinished { result ->
 
 def lastVersion = new BigDecimal(Files.readString(versionFile).trim())
 version = (bumpsVersion ? lastVersion.add(versionStep) : lastVersion).stripTrailingZeros().toPlainString()
-group = 'com.valentin4311.confect'
+group = 'io.github.catsightgk.confect'
 
 base {
     archivesName = 'Confect'
@@ -81,76 +85,55 @@ java {
     }
 }
 
-def forgeVersion = '1.20.1-47.4.20'
-def forgeCache = file(providers.gradleProperty('forgeGradleCache')
-    .getOrElse(new File(gradle.gradleUserHomeDir, 'caches/forge_gradle').path))
-def forgeJars = new File(forgeCache, 'minecraft_user_repo/net/minecraftforge/forge')
-def officialForge = new File(forgeJars, "${forgeVersion}_mapped_official_1.20.1/forge-${forgeVersion}_mapped_official_1.20.1.jar")
-def srgForge = new File(forgeJars, "${forgeVersion}/forge-${forgeVersion}-srg.jar")
-def mappings = new File(forgeCache, 'minecraft_user_repo/de/oceanlabs/mcp/mcp_config/1.20.1-20230612.114412/srg_to_official_1.20.1.tsrg')
-def remapper = new File(forgeCache, 'maven_downloader/net/minecraftforge/ForgeAutoRenamingTool/1.0.2/ForgeAutoRenamingTool-1.0.2-all.jar')
-
-def recoveredBytecode = tasks.register('recoveredBytecode', Jar) {
-    archiveFileName = 'recovered-srg.jar'
-    destinationDirectory = layout.buildDirectory.dir('recovery')
-    from('jar_contents') {
-        include 'com/**', 'org/**'
+sourceSets {
+    gameTest {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.runtimeClasspath
     }
 }
 
-def remap = { String taskName, inputJar, gameJar, boolean reverse ->
-    def outputJar = layout.buildDirectory.file("recovery/${taskName}.jar")
-    def logFile = layout.buildDirectory.file("recovery/${taskName}.log")
-    def originalMappedJar = layout.buildDirectory.file('recovery/deobfuscateRecovered.jar')
-    tasks.register(taskName, JavaExec) {
-        javaLauncher = javaToolchains.launcherFor(java.toolchain)
-        classpath = files(remapper)
-        mainClass = 'net.minecraftforge.fart.Main'
-        inputs.files(inputJar, mappings, gameJar)
-        if (reverse) {
-            inputs.file(originalMappedJar)
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', layout.buildDirectory.file('createSrgToMcp/output.srg').get().asFile.absolutePath
+            mods {
+                confect { source sourceSets.main }
+            }
         }
-        outputs.files(outputJar, logFile)
-        standardOutput = OutputStream.nullOutputStream()
-        doFirst {
-            args '--input', inputJar.get().asFile, '--output', outputJar.get().asFile,
-                '--names', mappings, '--lib', gameJar, '--threads', '2', '--log', logFile.get().asFile
-            if (reverse) {
-                args '--reverse', '--lib', originalMappedJar.get().asFile
+        client { }
+        server { args '--nogui' }
+        gameTestServer {
+            workingDirectory project.file('run-game-tests')
+            property 'forge.enabledGameTestNamespaces', 'confect'
+            mods {
+                confect { source sourceSets.gameTest }
             }
         }
     }
 }
 
-def deobfuscateRecovered = remap('deobfuscateRecovered', recoveredBytecode.flatMap { it.archiveFile }, srgForge, false)
-def recoveredMapped = files(layout.buildDirectory.file('recovery/deobfuscateRecovered.jar')).builtBy(deobfuscateRecovered)
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.blamejared.com' }
+    maven { url = 'https://api.modrinth.com/maven' }
+}
 
 dependencies {
-    compileOnly files(officialForge)
-    compileOnly recoveredMapped
-    compileOnly('org.jetbrains:annotations:24.1.0') { transitive = false }
-    compileOnly('com.google.code.findbugs:jsr305:3.0.2') { transitive = false }
-    compileOnly('com.google.guava:guava:31.1-jre') { transitive = false }
-    compileOnly('com.mojang:brigadier:1.1.8') { transitive = false }
-    compileOnly('com.mojang:datafixerupper:6.0.8') { transitive = false }
-    compileOnly('net.minecraftforge:eventbus:6.0.5') { transitive = false }
-    compileOnly('net.minecraftforge:fmlcore:1.20.1-47.3.0') { transitive = false }
-    compileOnly('net.minecraftforge:javafmllanguage:1.20.1-47.3.0') { transitive = false }
-    compileOnly('net.minecraftforge:mergetool:1.1.5:api') { transitive = false }
-    compileOnly('org.joml:joml:1.10.5') { transitive = false }
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.20'
+    compileOnly 'org.jetbrains:annotations:24.1.0'
+    compileOnly 'org.spongepowered:mixin:0.8.5'
+    compileOnly fg.deobf('maven.modrinth:jade:11.13.3+forge')
+    compileOnly fg.deobf('mezz.jei:jei-1.20.1-common-api:15.20.0.132')
+    compileOnly fg.deobf('mezz.jei:jei-1.20.1-forge-api:15.20.0.132')
 }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '1000', '-Xlint:unchecked', '-Werror']
 }
-
-def compiledChanges = tasks.register('compiledChanges', Jar) {
-    archiveFileName = 'changes-official.jar'
-    destinationDirectory = layout.buildDirectory.dir('recovery')
-    from(sourceSets.main.output.classesDirs)
-}
-
-def reobfuscateChanges = remap('reobfuscateChanges', compiledChanges.flatMap { it.archiveFile }, officialForge, true)
 
 tasks.named('processResources') {
     inputs.property('modVersion', project.version)
@@ -172,18 +155,15 @@ modJar.configure {
         from('src/main/resources/META-INF/MANIFEST.MF')
         attributes('Implementation-Version': project.version)
     }
-    dependsOn reobfuscateChanges
-    // Replace only the classes built from source. All other classes use the recovery snapshot.
-    eachFile { details ->
-        if (sourceSets.main.output.classesDirs.any { details.file.toPath().startsWith(it.toPath()) }) {
-            details.exclude()
-        }
+    finalizedBy 'reobfJar'
+}
+
+spotless {
+    java {
+        target 'src/**/*.java'
+        googleJavaFormat('1.22.0').aosp()
+        removeUnusedImports()
+        trimTrailingWhitespace()
+        endWithNewline()
     }
-    from({ zipTree(layout.buildDirectory.file('recovery/reobfuscateChanges.jar').get().asFile) }) {
-        include 'com/**', 'org/**'
-    }
-    from('jar_contents') {
-        include 'com/**', 'org/**'
-    }
-    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 }

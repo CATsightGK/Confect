@@ -1,6 +1,7 @@
 {
-    "parent": "block/cross",
-    "textures": {
-        "cross": "confect:block/banana_seaweed"
-    }
+  "parent": "block/cross",
+  "textures": {
+    "cross": "confect:block/banana_seaweed"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

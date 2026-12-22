@@ -1,8 +1,9 @@
 {
-    "parent": "block/stairs",
-    "textures": {
-        "bottom": "confect:block/cotton_candy_block",
-        "top": "confect:block/cotton_candy_block",
-        "side": "confect:block/cotton_candy_block"
-    }
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "confect:block/cotton_candy_block",
+    "top": "confect:block/cotton_candy_block",
+    "side": "confect:block/cotton_candy_block"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

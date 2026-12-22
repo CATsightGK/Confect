@@ -1,8 +1,7 @@
 {
   "parent": "block/cross",
-  "textures":
-  {
+  "textures": {
     "cross": "confect:block/white_chocolate_mushroom0"
-  }
+  },
+  "render_type": "minecraft:cutout_mipped"
 }
-

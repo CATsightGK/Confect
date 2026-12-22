@@ -1,6 +1,7 @@
 {
-    "parent": "block/cross",
-    "textures": {
-        "cross": "confect:block/fraise_tagada_flower"
-    }
+  "parent": "block/cross",
+  "textures": {
+    "cross": "confect:block/fraise_tagada_flower"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

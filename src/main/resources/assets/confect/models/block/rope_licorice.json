@@ -1,6 +1,7 @@
 {
-    "parent": "block/crop",
-    "textures": {
-        "crop": "confect:block/rope_licorice"
-    }
+  "parent": "block/crop",
+  "textures": {
+    "crop": "confect:block/rope_licorice"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

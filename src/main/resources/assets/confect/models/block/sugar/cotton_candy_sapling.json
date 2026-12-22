@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "textures": {
     "cross": "confect:block/cotton_candy_sapling"
-  }
+  },
+  "render_type": "minecraft:cutout_mipped"
 }
-

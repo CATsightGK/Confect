@@ -2,6 +2,6 @@
   "parent": "minecraft:block/leaves",
   "textures": {
     "all": "confect:block/chocolate_leaves_milk"
-  }
+  },
+  "render_type": "minecraft:cutout_mipped"
 }
-

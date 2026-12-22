@@ -1,6 +1,7 @@
 {
-    "parent": "block/cross",
-    "textures": {
-        "cross": "confect:block/candy_sapling.0"
-    }
+  "parent": "block/cross",
+  "textures": {
+    "cross": "confect:block/candy_sapling.0"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

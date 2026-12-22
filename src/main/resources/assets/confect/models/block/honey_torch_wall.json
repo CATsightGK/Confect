@@ -1,6 +1,7 @@
 {
-    "parent": "minecraft:block/template_torch_wall",
-    "textures": {
-        "torch": "confect:block/honey_torch"
-    }
+  "parent": "minecraft:block/template_torch_wall",
+  "textures": {
+    "torch": "confect:block/honey_torch"
+  },
+  "render_type": "minecraft:cutout_mipped"
 }

@@ -2,5 +2,6 @@
   "parent": "minecraft:block/template_hanging_lantern",
   "textures": {
     "lantern": "confect:block/caramel_lamp"
-  }
+  },
+  "render_type": "minecraft:cutout_mipped"
 }
