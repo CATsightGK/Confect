@@ -19,6 +19,13 @@ public final class JellyBlockClientExtensions implements IClientBlockExtensions 
     @Override
     public boolean addDestroyEffects(
             BlockState state, Level level, BlockPos pos, ParticleEngine manager) {
+        if (this.fragmentParticle == null) {
+            return false;
+        }
+        ParticleOptions particle = this.fragmentParticle.get();
+        if (particle == null) {
+            return false;
+        }
         for (AABB box : state.getShape(level, pos).toAabbs()) {
             int xSteps = Math.max(1, (int) Math.ceil((box.maxX - box.minX) * 4.0));
             int ySteps = Math.max(1, (int) Math.ceil((box.maxY - box.minY) * 4.0));
@@ -36,7 +43,7 @@ public final class JellyBlockClientExtensions implements IClientBlockExtensions 
                         double velocityZ =
                                 (localZ - 0.5) * 0.16 + level.getRandom().nextGaussian() * 0.025;
                         level.addParticle(
-                                this.fragmentParticle.get(),
+                                particle,
                                 pos.getX() + localX,
                                 pos.getY() + localY,
                                 pos.getZ() + localZ,
